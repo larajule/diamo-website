@@ -5,6 +5,8 @@ description: 'Rigid training plans ignore the female cycle. Learn why that fails
 pubDate: '2026-06-05'
 author: 'diamo Team'
 tags: ["Women's Health", 'Fitness Apps', 'Cycle-Based Training', 'Training Planning', 'Biohacking']
+hreflangDe: 'https://diamo.club/blog/standard-fitness-apps-vs-zyklus/'
+hreflangEn: 'https://diamo.club/en/blog/standard-fitness-apps-vs-cycle/'
 ---
 
 You open your fitness app, see today's training plan: "Legs & Glutes: Heavy squats, 4×8, progressive overload." But today you feel like you've been hit by a truck. Tired, bloated, every muscle protesting at the mere thought. The app doesn't care. Its algorithm knows only one direction: forward.

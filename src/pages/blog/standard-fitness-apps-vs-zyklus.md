@@ -5,6 +5,8 @@ description: 'Starre Trainingspläne ignorieren den weiblichen Zyklus. Erfahre, 
 pubDate: '2026-06-05'
 author: 'diamo Team'
 tags: ['Frauengesundheit', 'Fitness-Apps', 'Zyklusbasiertes Training', 'Trainingsplanung', 'Biohacking']
+hreflangDe: 'https://diamo.club/blog/standard-fitness-apps-vs-zyklus/'
+hreflangEn: 'https://diamo.club/en/blog/standard-fitness-apps-vs-cycle/'
 ---
 
 Du öffnest deine Fitness-App, siehst den Trainingsplan für heute: „Beine & Glutes: Schwere Kniebeugen, 4×8, progressive Steigerung." Du fühlst dich aber heute wie überrollt. Müde, aufgebläht, jeder Muskel protestiert schon bei der Vorstellung. Die App interessiert das nicht. Ihr Algorithmus kennt nur eine Richtung: vorwärts.
