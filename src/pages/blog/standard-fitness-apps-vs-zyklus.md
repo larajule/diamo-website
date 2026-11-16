@@ -1,7 +1,7 @@
 ---
 layout: '../../layouts/BlogPostLayout.astro'
 title: 'Warum Standard-Fitness-Apps für Frauen nicht funktionieren'
-description: 'Dein Algorithmus kennt nur eine Richtung: vorwärts. Warum starre Trainingspläne den weiblichen Körper ignorieren – und was der Unterschied ist.'
+description: 'Nicht jeder Tag ist gleich. Warum starre Trainingspläne oft zu kurz greifen und wie personalisierte Bewegung besser zu deinem Alltag passen kann.'
 pubDate: '2026-06-05'
 author: 'diamo Team'
 tags: ['Frauengesundheit', 'Fitness-Apps', 'Zyklusbasiertes Training', 'Trainingsplanung', 'Biohacking']
