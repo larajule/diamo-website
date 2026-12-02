@@ -9,19 +9,23 @@ export interface Props {
   canonicalUrl?: string;
   hreflangDe?: string;
   hreflangEn?: string;
+  lang?: string;
 }
 
 const {
   title = "diamo | Female Health, Longevity & Personalized Movement",
   description = "Meet diamo. A female health and longevity platform connecting personalized movement, body intelligence and real-life community. Join the club.",
   keywords = "female health, longevity, personalized training, women fitness, female community Cologne, Frauengesundheit, personalisiertes Training",
-  ogTitle = "diamo | Female Health, Longevity & Personalized Movement",
-  ogDescription = "Meet diamo. A female health and longevity platform connecting personalized movement, body intelligence and real-life community. Join the club.",
+  ogTitle,
+  ogDescription,
   ogImage = "https://diamo.club/images/diamo-og.jpg",
   canonicalUrl,
   hreflangDe,
-  hreflangEn
+  hreflangEn,
+  lang = 'de',
 } = Astro.props;
+
+const ogLocale = lang === 'en' ? 'en_US' : 'de_DE';
 ---
 
 <title>{title}</title>
@@ -43,7 +47,7 @@ const {
 <meta property="og:description" content={ogDescription || description} />
 <meta property="og:type" content="website" />
 <meta property="og:image" content={ogImage} />
-<meta property="og:locale" content="de_DE" />
+<meta property="og:locale" content={ogLocale} />
 <meta property="og:site_name" content="diamo" />
 {canonicalUrl && <meta property="og:url" content={canonicalUrl} />}
 
@@ -66,7 +70,9 @@ const {
     "email": "hello@diamo.club",
     "contactType": "customer service"
   },
-  "sameAs": []
+  "sameAs": [
+    "https://www.instagram.com/diamo_club/"
+  ]
 })} />
 
 <!-- JSON-LD SoftwareApplication -->

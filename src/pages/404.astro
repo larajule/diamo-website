@@ -1,0 +1,84 @@
+---
+import Layout from '../layouts/Layout.astro';
+import AnnouncementTicker from '../components/AnnouncementTicker.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout
+  title="Coming Soon | diamo"
+  description="Diese Seite von diamo ist bald verfügbar. Unser Community & Walking Club ist bereits offen."
+  noIndex={true}
+  lang="de"
+>
+  <AnnouncementTicker />
+  <Navbar />
+  <main class="soon-404">
+    <div class="container soon-404-inner">
+      <span class="soon-404-badge" data-i18n="coming.404.badge">COMING SOON</span>
+      <h1 data-i18n="coming.404.title">DIESER BEREICH IST BALD DA.</h1>
+      <p data-i18n="coming.404.desc">
+        Wir überarbeiten die diamo Website gerade. Alles rund um App, Artikel und Early Access ist bald wieder online. Unseren Community &amp; Walking Club findest du schon auf der Startseite.
+      </p>
+      <div class="soon-404-actions">
+        <a href="/" class="btn btn-primary" data-i18n="coming.404.home">Zur Startseite</a>
+        <a href="/#club" class="btn btn-secondary" data-i18n="coming.404.club">Zum Walking Club</a>
+      </div>
+    </div>
+  </main>
+  <Footer />
+</Layout>
+
+<style>
+  .soon-404 {
+    min-height: 68svh;
+    display: flex;
+    align-items: center;
+    padding: 6rem 1.5rem;
+    background: var(--ivory, #FCFBF7);
+  }
+
+  .soon-404-inner {
+    max-width: 640px;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.25rem;
+  }
+
+  .soon-404-badge {
+    font-family: var(--font-sans);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 0.4rem 1rem;
+    border-radius: 100px;
+    background: rgba(44, 122, 255, 0.1);
+    color: var(--cobalt, #1535A8);
+    border: 1px solid rgba(44, 122, 255, 0.25);
+  }
+
+  .soon-404-inner h1 {
+    font-family: var(--font-serif);
+    font-size: clamp(2.1rem, 5vw, 3.4rem);
+    color: var(--navy, #0C2A6E);
+    margin: 0;
+  }
+
+  .soon-404-inner p {
+    color: var(--text-secondary);
+    line-height: 1.7;
+    margin: 0 auto 0.5rem;
+  }
+
+  .soon-404-actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+</style>
+

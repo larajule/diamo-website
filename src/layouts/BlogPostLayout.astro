@@ -4,6 +4,9 @@ import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
 
 const { frontmatter } = Astro.props;
+const hreflangDe = frontmatter.hreflangDe ?? undefined;
+const hreflangEn = frontmatter.hreflangEn ?? undefined;
+const lang = Astro.url.pathname.startsWith('/en/') ? 'en' : 'de';
 const formattedDate = new Date(frontmatter.pubDate).toLocaleDateString('de-DE', {
   year: 'numeric',
   month: 'long',
@@ -11,7 +14,7 @@ const formattedDate = new Date(frontmatter.pubDate).toLocaleDateString('de-DE', 
 });
 ---
 
-<Layout title={`${frontmatter.title} | diamo Blog`} description={frontmatter.description} canonicalOverride={frontmatter.canonicalUrl}>
+<Layout title={`${frontmatter.title} | diamo`} description={frontmatter.description} canonicalOverride={frontmatter.canonicalUrl} hreflangDe={hreflangDe} hreflangEn={hreflangEn} lang={lang}>
   <Navbar />
   <main>
     <article class="blog-post section">
