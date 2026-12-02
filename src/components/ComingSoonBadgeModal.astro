@@ -1,0 +1,239 @@
+---
+---
+<div class="csb-overlay" id="csb-overlay" role="dialog" aria-modal="true" aria-labelledby="csb-headline">
+  <div class="csb-backdrop" id="csb-backdrop"></div>
+  <div class="csb-card">
+    <button class="csb-close" id="csb-close" type="button" aria-label="Close">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+
+    <span class="csb-pill">
+      <span class="csb-pill-dot"></span>
+      <span data-i18n="coming.modal.badge">COMING SOON</span>
+    </span>
+
+    <h2 class="csb-headline" id="csb-headline" data-i18n="coming.modal.headline">WE ARE STILL BUILDING, GIRLS.</h2>
+
+    <p class="csb-body" data-i18n="coming.modal.body">
+      Wir bauen gerade im Hintergrund an diamo. Alles rund um App, Guides und Beta kommt bald. Unser Community &amp; Walking Club startet aber schon jetzt.
+    </p>
+
+    <div class="csb-actions">
+      <button class="csb-btn-primary" id="csb-dismiss-btn" type="button" data-i18n="coming.modal.cta">
+        Alles klar, weiter zur Seite
+      </button>
+      <a href="/#club" class="csb-link" id="csb-club-link" data-i18n="coming.modal.club">
+        Direkt zum Walking Club ↓
+      </a>
+    </div>
+  </div>
+</div>
+
+<style>
+  .csb-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.35s ease;
+  }
+
+  .csb-overlay.open {
+    opacity: 1;
+    pointer-events: all;
+  }
+
+  .csb-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 20, 65, 0.45);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+
+  .csb-card {
+    position: relative;
+    background: linear-gradient(135deg, #EBF3FF 0%, #D6EAFF 100%);
+    border: 1px solid rgba(21, 53, 168, 0.14);
+    border-radius: 24px;
+    padding: 2.75rem 2.25rem 2.25rem;
+    max-width: 420px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 24px 64px rgba(12, 42, 110, 0.24), 0 0 0 1px rgba(200, 222, 245, 0.6);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.1rem;
+    transform: translateY(10px) scale(0.98);
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .csb-overlay.open .csb-card {
+    transform: translateY(0) scale(1);
+  }
+
+  .csb-close {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: rgba(12, 42, 110, 0.07);
+    border: none;
+    cursor: pointer;
+    color: rgba(12, 42, 110, 0.55);
+    padding: 0.4rem;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+  }
+
+  .csb-close:hover {
+    color: var(--navy, #0C2A6E);
+    background: rgba(12, 42, 110, 0.14);
+  }
+
+  .csb-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--font-sans, 'Inter', sans-serif);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--cobalt, #1535A8);
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid rgba(21, 53, 168, 0.16);
+    padding: 0.38rem 0.9rem;
+    border-radius: 100px;
+  }
+
+  .csb-pill-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--electric-blue, #2C7AFF);
+    box-shadow: 0 0 8px rgba(44, 122, 255, 0.8);
+  }
+
+  .csb-headline {
+    font-family: var(--font-serif, 'Playfair Display', serif);
+    font-size: clamp(1.65rem, 5vw, 2.15rem);
+    font-weight: 700;
+    color: var(--navy, #0C2A6E);
+    letter-spacing: -0.02em;
+    line-height: 1.08;
+    margin: 0;
+  }
+
+  .csb-body {
+    font-family: var(--font-sans, 'Inter', sans-serif);
+    font-size: 0.94rem;
+    color: rgba(12, 42, 110, 0.72);
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  .csb-actions {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 0.35rem;
+  }
+
+  .csb-btn-primary {
+    font-family: var(--font-sans, 'Inter', sans-serif);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    padding: 0.9rem 2rem;
+    border-radius: 100px;
+    border: none;
+    background: var(--navy, #0C2A6E);
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.25s;
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .csb-btn-primary:hover {
+    background: var(--cobalt, #1535A8);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(21, 53, 168, 0.28);
+  }
+
+  .csb-link {
+    font-family: var(--font-sans, 'Inter', sans-serif);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--cobalt, #1535A8);
+    text-decoration: none;
+    transition: opacity 0.2s;
+  }
+
+  .csb-link:hover {
+    opacity: 0.75;
+  }
+
+  @media (max-width: 480px) {
+    .csb-card {
+      padding: 2.5rem 1.5rem 2rem;
+    }
+  }
+</style>
+
+<script is:inline>
+  (function() {
+    var STORAGE_KEY = 'diamo-coming-badge-dismissed';
+    if (sessionStorage.getItem(STORAGE_KEY)) return;
+
+    var overlay = document.getElementById('csb-overlay');
+    var closeBtn = document.getElementById('csb-close');
+    var backdrop = document.getElementById('csb-backdrop');
+    var dismissBtn = document.getElementById('csb-dismiss-btn');
+    var clubLink = document.getElementById('csb-club-link');
+
+    if (!overlay) return;
+
+    function open() {
+      overlay.classList.add('open');
+      overlay.setAttribute('aria-hidden', 'false');
+    }
+
+    function close() {
+      overlay.classList.remove('open');
+      overlay.setAttribute('aria-hidden', 'true');
+      sessionStorage.setItem(STORAGE_KEY, '1');
+    }
+
+    requestAnimationFrame(function() {
+      open();
+    });
+
+    if (closeBtn) closeBtn.addEventListener('click', close);
+    if (backdrop) backdrop.addEventListener('click', close);
+    if (dismissBtn) dismissBtn.addEventListener('click', close);
+    if (clubLink) {
+      clubLink.addEventListener('click', function() {
+        close();
+      });
+    }
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') close();
+    });
+  })();
+</script>
