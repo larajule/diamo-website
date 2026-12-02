@@ -1,11 +1,12 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import AnnouncementTicker from '../components/AnnouncementTicker.astro';
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
-import WaitlistModal from '../components/WaitlistModal.astro';
 ---
 
 <Layout title="Impressum | diamo" description="Impressum und rechtliche Informationen von diamo.">
+  <AnnouncementTicker />
   <Navbar />
   <main>
     <section class="impressum section">
@@ -87,7 +88,6 @@ import WaitlistModal from '../components/WaitlistModal.astro';
     </section>
   </main>
   <Footer />
-  <WaitlistModal />
 </Layout>
 
 <style>

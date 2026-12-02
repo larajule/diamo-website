@@ -1,0 +1,292 @@
+---
+---
+<!-- What diamo plans to do -->
+<section class="vision" id="vision">
+  <div class="vision-bg-wrap" aria-hidden="true">
+    <img src="/images/campaign-myth.jpg" alt="" class="vision-bg-img" />
+    <div class="vision-bg-overlay"></div>
+  </div>
+  <div class="vision-content">
+    <span class="vision-label" data-i18n="coming.vision.label">WAS DIAMO VORHAT</span>
+    <h2 class="vision-headline">
+      <span class="vh-line" data-i18n="coming.vision.headline1">BEWEGUNG, DIE</span>
+      <span class="vh-line vh-line--mid">
+        <span data-i18n="coming.vision.headline2">ZU DEINEM</span>
+        <em class="vh-italic" data-i18n="coming.vision.headline3">KÖRPER PASST.</em>
+      </span>
+    </h2>
+    <div class="vision-body">
+      <p data-i18n="coming.vision.p1">
+        Die meisten Fitness- und Health-Apps wurden für eine starre 24-Stunden-Logik gebaut. Wir bauen für den weiblichen Rhythmus — für Energie, Zyklus, Regeneration und langfristige Gesundheit.
+      </p>
+      <p data-i18n="coming.vision.p2">
+        diamo verbindet personalisiertes Training, fundiertes Körperwissen und echte Begegnungen im echten Leben.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Everything else: Coming Soon -->
+<section class="soon-grid-section" id="coming-soon">
+  <div class="container">
+    <div class="soon-header">
+      <span class="section-label" data-i18n="coming.soon.label">ALLES WEITERE · COMING SOON</span>
+      <h2 class="soon-headline" data-i18n="coming.soon.headline">WIR MACHEN UNS BEREIT.</h2>
+      <p class="soon-sub" data-i18n="coming.soon.sub">
+        App, Wissensplattform und Beta-Zugang sind gerade im Aufbau und gehen bald wieder vollständig online.
+      </p>
+    </div>
+
+    <div class="soon-cards">
+      <article class="soon-card">
+        <div class="soon-card-top">
+          <span class="soon-index">01</span>
+          <span class="soon-pill" data-i18n="coming.soon.pill">Coming Soon</span>
+        </div>
+        <h3 data-i18n="coming.soon.c1.title">Die diamo App</h3>
+        <p data-i18n="coming.soon.c1.desc">
+          Workouts, Intensität und Regeneration, die sich dynamisch an deinen Zyklus, deinen Schlaf und deinen Alltag anpassen.
+        </p>
+      </article>
+
+      <article class="soon-card">
+        <div class="soon-card-top">
+          <span class="soon-index">02</span>
+          <span class="soon-pill" data-i18n="coming.soon.pill">Coming Soon</span>
+        </div>
+        <h3 data-i18n="coming.soon.c2.title">Körperwissen &amp; Guides</h3>
+        <p data-i18n="coming.soon.c2.desc">
+          Ehrliche, evidenzbasierte Artikel über Krafttraining, Ausdauer, Hormone und Wearables — ohne Wellness-Mythen.
+        </p>
+      </article>
+
+      <article class="soon-card">
+        <div class="soon-card-top">
+          <span class="soon-index">03</span>
+          <span class="soon-pill" data-i18n="coming.soon.pill">Coming Soon</span>
+        </div>
+        <h3 data-i18n="coming.soon.c3.title">Beta &amp; Early Access</h3>
+        <p data-i18n="coming.soon.c3.desc">
+          Sobald wir die nächsten Beta-Plätze öffnen, erfährst du es zuerst über unsere Community und auf Instagram.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* ── Vision Manifesto Block ── */
+  .vision {
+    position: relative;
+    background: #0C2A6E;
+    padding: 8.5rem 2rem;
+    overflow: hidden;
+  }
+
+  .vision-bg-wrap {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+  }
+
+  .vision-bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    opacity: 0.22;
+    mix-blend-mode: luminosity;
+  }
+
+  .vision-bg-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      135deg,
+      rgba(12, 42, 110, 0.88) 0%,
+      rgba(12, 42, 110, 0.68) 50%,
+      rgba(21, 53, 168, 0.78) 100%
+    );
+  }
+
+  .vision-content {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .vision-label {
+    display: inline-block;
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(200, 222, 245, 0.75);
+    margin-bottom: 1.75rem;
+  }
+
+  .vision-headline {
+    font-family: var(--font-serif);
+    font-size: clamp(2.6rem, 7vw, 5.5rem);
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.03;
+    letter-spacing: -0.02em;
+    margin-bottom: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.06em;
+  }
+
+  .vh-line { display: block; }
+
+  .vh-line--mid {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 0.25em;
+    flex-wrap: wrap;
+  }
+
+  .vh-italic {
+    font-style: italic;
+    color: var(--ice-blue, #C8DEF5);
+  }
+
+  .vision-body {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .vision-body p {
+    font-family: var(--font-sans);
+    font-size: 1.08rem;
+    line-height: 1.7;
+    color: rgba(255,255,255,0.72);
+    margin: 0 auto 0.9rem;
+  }
+
+  .vision-body p:last-child {
+    margin-bottom: 0;
+    color: rgba(255,255,255,0.92);
+    font-weight: 500;
+  }
+
+  /* ── Everything Else Coming Soon Grid ── */
+  .soon-grid-section {
+    background: var(--ivory, #FCFBF7);
+    padding: 6.5rem 2rem;
+  }
+
+  .soon-header {
+    text-align: center;
+    max-width: 620px;
+    margin: 0 auto 3.5rem;
+  }
+
+  .soon-headline {
+    font-family: var(--font-serif);
+    font-size: clamp(2rem, 4.5vw, 3.25rem);
+    font-weight: 700;
+    color: var(--navy, #0C2A6E);
+    letter-spacing: -0.02em;
+    line-height: 1.05;
+    margin: 0.5rem 0 1rem;
+  }
+
+  .soon-sub {
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    color: rgba(12, 42, 110, 0.62);
+    line-height: 1.65;
+    margin: 0 auto;
+  }
+
+  .soon-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    max-width: 1080px;
+    margin: 0 auto;
+  }
+
+  .soon-card {
+    background: #fff;
+    border: 1px solid rgba(12, 42, 110, 0.08);
+    border-radius: var(--radius-lg, 24px);
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    box-shadow: 0 4px 20px rgba(0, 32, 96, 0.04);
+    transition: transform var(--transition-base), box-shadow var(--transition-base);
+  }
+
+  .soon-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+  }
+
+  .soon-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .soon-index {
+    font-family: var(--font-mono, monospace);
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--cobalt, #1535A8);
+    letter-spacing: 0.08em;
+  }
+
+  .soon-pill {
+    font-family: var(--font-sans);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.75rem;
+    border-radius: 100px;
+    background: rgba(44, 122, 255, 0.09);
+    color: var(--cobalt, #1535A8);
+    border: 1px solid rgba(44, 122, 255, 0.22);
+  }
+
+  .soon-card h3 {
+    font-family: var(--font-serif);
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--navy, #0C2A6E);
+    letter-spacing: -0.01em;
+    margin: 0;
+  }
+
+  .soon-card p {
+    font-family: var(--font-sans);
+    font-size: 0.94rem;
+    line-height: 1.65;
+    color: var(--text-secondary, #6B6B73);
+    margin: 0;
+  }
+
+  @media (max-width: 900px) {
+    .soon-cards {
+      grid-template-columns: 1fr;
+      max-width: 520px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .vision { padding: 6rem 1.5rem; }
+    .soon-grid-section { padding: 4.5rem 1.5rem; }
+    .vh-line--mid { flex-direction: column; align-items: center; gap: 0; }
+  }
+</style>

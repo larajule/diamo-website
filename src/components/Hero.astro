@@ -2,7 +2,7 @@
 ---
 <section class="hero" id="hero">
   <div class="hero-bg">
-    <img src="/images/hero-campaign.jpg" alt="HOT GIRLS GET OLDER — diamo campaign" class="hero-img" />
+    <img src="/images/hero-campaign.jpg" alt="diamo — coming soon" class="hero-img" />
     <div class="hero-gradient"></div>
   </div>
 
@@ -10,18 +10,18 @@
     <div class="hero-text">
       <span class="hero-label">
         <span class="hero-label-dot"></span>
-        FEMALE HEALTH &amp; LONGEVITY
+        <span data-i18n="coming.hero.badge">COMING SOON · FEMALE HEALTH &amp; LONGEVITY</span>
       </span>
-      <h1 class="hero-headline" data-i18n="hero.title">HEY GIRL. LET'S PLAY THE LONG GAME.</h1>
-      <p class="hero-body" data-i18n="hero.description">
-        Your female health and longevity platform for personalized movement, body intelligence and real-life connection.
+      <h1 class="hero-headline" data-i18n="coming.hero.title">ETWAS NEUES ENTSTEHT.</h1>
+      <p class="hero-body" data-i18n="coming.hero.description">
+        Wir bauen diamo — eine Plattform für personalisierte Bewegung, Körperwissen und echte Frauengesundheit. App, Guides und Beta sind bald da. Unser Community &amp; Walking Club startet schon jetzt.
       </p>
       <div class="hero-cta-row">
-        <button type="button" class="hero-btn-primary" data-open-beta>
-          <span data-i18n="hero.cta.beta">Get Early Access</span>
+        <a href="/#club" class="hero-btn-primary">
+          <span data-i18n="coming.hero.cta.club">Community &amp; Walking Club joinen</span>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </button>
-        <a href="/#app" class="hero-link-secondary" data-i18n="hero.cta.app">Explore the App ↓</a>
+        </a>
+        <a href="/#vision" class="hero-link-secondary" data-i18n="coming.hero.cta.vision">Was diamo vorhat ↓</a>
       </div>
     </div>
   </div>
@@ -30,7 +30,7 @@
 <style>
   .hero {
     position: relative;
-    min-height: 100svh;
+    min-height: calc(100svh - 108px);
     display: flex;
     align-items: flex-end;
     overflow: hidden;
@@ -55,10 +55,10 @@
     inset: 0;
     background: linear-gradient(
       to bottom,
-      rgba(0,10,30,0.08) 0%,
-      rgba(0,10,30,0.15) 35%,
-      rgba(0,10,30,0.65) 65%,
-      rgba(0,10,30,0.90) 100%
+      rgba(0,10,30,0.12) 0%,
+      rgba(0,10,30,0.22) 35%,
+      rgba(0,10,30,0.72) 65%,
+      rgba(0,10,30,0.92) 100%
     );
   }
 
@@ -72,33 +72,34 @@
   }
 
   .hero-text {
-    max-width: 640px;
+    max-width: 660px;
   }
 
   .hero-label {
     display: inline-flex;
     align-items: center;
-    gap: 0.5rem;
+    gap: 0.55rem;
     font-family: var(--font-sans);
-    font-size: 0.65rem;
+    font-size: 0.68rem;
     font-weight: 700;
     letter-spacing: 0.18em;
     text-transform: uppercase;
     color: #fff;
-    background: rgba(44, 122, 255, 0.28);
-    border: 1px solid rgba(44, 122, 255, 0.4);
+    background: rgba(44, 122, 255, 0.32);
+    border: 1px solid rgba(44, 122, 255, 0.5);
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
-    padding: 0.4rem 0.9rem;
+    padding: 0.45rem 1rem;
     border-radius: 100px;
     margin-bottom: 1.75rem;
   }
 
   .hero-label-dot {
-    width: 5px;
-    height: 5px;
+    width: 6px;
+    height: 6px;
     border-radius: 50%;
     background: var(--electric-blue, #2C7AFF);
+    box-shadow: 0 0 10px rgba(44, 122, 255, 0.9);
     flex-shrink: 0;
   }
 
@@ -107,7 +108,7 @@
     font-size: clamp(2.6rem, 6vw, 5rem);
     font-weight: 700;
     color: #fff;
-    line-height: 1.0;
+    line-height: 1.02;
     letter-spacing: -0.02em;
     margin-bottom: 1.5rem;
   }
@@ -116,14 +117,14 @@
     font-family: var(--font-sans);
     font-size: 1.05rem;
     line-height: 1.65;
-    color: rgba(255,255,255,0.72);
+    color: rgba(255,255,255,0.78);
     margin-bottom: 2.25rem;
-    max-width: 480px;
+    max-width: 520px;
   }
 
   .hero-cta-row {
     display: flex;
-    gap: 1rem;
+    gap: 1.25rem;
     flex-wrap: wrap;
     align-items: center;
   }
@@ -131,7 +132,7 @@
   .hero-btn-primary {
     display: inline-flex;
     align-items: center;
-    gap: 0.5rem;
+    gap: 0.6rem;
     font-family: var(--font-sans);
     font-size: 0.9rem;
     font-weight: 700;
@@ -141,6 +142,7 @@
     border: none;
     background: #fff;
     color: var(--navy, #0C2A6E);
+    text-decoration: none;
     cursor: pointer;
     transition: all 0.25s cubic-bezier(0.16,1,0.3,1);
     box-shadow: 0 4px 20px rgba(255,255,255,0.15);
@@ -149,21 +151,25 @@
   .hero-btn-primary:hover {
     background: var(--ice-blue, #C8DEF5);
     transform: translateY(-2px);
-    box-shadow: 0 8px 32px rgba(200,222,245,0.2);
+    box-shadow: 0 8px 32px rgba(200,222,245,0.25);
   }
 
   .hero-link-secondary {
     font-family: var(--font-sans);
-    font-size: 0.88rem;
+    font-size: 0.9rem;
     font-weight: 500;
-    color: rgba(255,255,255,0.6);
+    color: rgba(255,255,255,0.7);
     text-decoration: none;
     transition: color 0.2s;
   }
-  .hero-link-secondary:hover { color: rgba(255,255,255,0.9); }
+
+  .hero-link-secondary:hover {
+    color: #fff;
+  }
 
   @media (max-width: 768px) {
-    .hero-content { padding: 2rem 1.5rem 4rem; }
+    .hero { min-height: 82svh; }
+    .hero-content { padding: 2.5rem 1.5rem 3.5rem; }
     .hero-text { max-width: 100%; }
     .hero-headline { font-size: clamp(2.2rem, 10vw, 3.2rem); }
   }

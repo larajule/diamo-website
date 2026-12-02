@@ -1,11 +1,12 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import AnnouncementTicker from '../components/AnnouncementTicker.astro';
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
-import WaitlistModal from '../components/WaitlistModal.astro';
 ---
 
 <Layout title="Datenschutzerklärung | diamo" description="Datenschutzerklärung der diamo App und Website – DSGVO-konform.">
+  <AnnouncementTicker />
   <Navbar />
   <main>
     <section class="legal section">
@@ -154,7 +155,6 @@ import WaitlistModal from '../components/WaitlistModal.astro';
     </section>
   </main>
   <Footer />
-  <WaitlistModal />
 </Layout>
 
 <style>
