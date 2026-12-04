@@ -60,16 +60,29 @@
         </p>
       </article>
 
-      <article class="soon-card">
+      <article class="soon-card soon-card--cta">
         <div class="soon-card-top">
           <span class="soon-index">03</span>
-          <span class="soon-pill" data-i18n="coming.soon.pill">Coming Soon</span>
+          <span class="soon-pill" data-i18n="coming.soon.pill.open">Warteliste offen</span>
         </div>
-        <h3 data-i18n="coming.soon.c3.title">Beta &amp; Early Access</h3>
+        <h3 data-i18n="coming.soon.c3.title">Warteliste &amp; Early Access</h3>
         <p data-i18n="coming.soon.c3.desc">
-          Sobald wir die nächsten Beta Plätze öffnen, erfährst du es zuerst über unsere Community und auf Instagram.
+          Sobald wir die ersten Plätze für den Launch öffnen, erfährst du es als Erste. Trag dich jetzt direkt auf die Warteliste ein.
         </p>
+        <button type="button" class="soon-waitlist-btn" data-open-waitlist data-i18n="coming.soon.c3.cta">
+          Auf die Warteliste →
+        </button>
       </article>
+    </div>
+
+    <div class="soon-waitlist-banner">
+      <div class="soon-wb-text">
+        <span class="soon-wb-eyebrow" data-i18n="coming.wb.eyebrow">NICHTS VERPASSEN</span>
+        <h3 data-i18n="coming.wb.title">Du willst dabei sein, sobald diamo live geht?</h3>
+      </div>
+      <button type="button" class="btn btn-primary soon-wb-btn" data-open-waitlist data-i18n="coming.wb.cta">
+        Auf die Warteliste setzen
+      </button>
     </div>
   </div>
 </section>
@@ -275,6 +288,74 @@
     line-height: 1.65;
     color: var(--text-secondary, #6B6B73);
     margin: 0;
+  }
+
+  .soon-card--cta {
+    border-color: rgba(44, 122, 255, 0.25);
+    background: linear-gradient(180deg, #ffffff 0%, #f4f8ff 100%);
+  }
+
+  .soon-waitlist-btn {
+    margin-top: auto;
+    padding: 0.7rem 1.25rem;
+    border-radius: 100px;
+    border: none;
+    background: var(--navy, #0C2A6E);
+    color: #fff;
+    font-family: var(--font-sans);
+    font-size: 0.84rem;
+    font-weight: 700;
+    cursor: pointer;
+    width: fit-content;
+    transition: all 0.25s;
+  }
+
+  .soon-waitlist-btn:hover {
+    background: var(--cobalt, #1535A8);
+    transform: translateY(-2px);
+  }
+
+  .soon-waitlist-banner {
+    max-width: 1080px;
+    margin: 2.5rem auto 0;
+    padding: 2rem 2.25rem;
+    border-radius: var(--radius-lg, 24px);
+    background: linear-gradient(135deg, #0C2A6E 0%, #1535A8 100%);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    box-shadow: 0 16px 40px rgba(12, 42, 110, 0.16);
+  }
+
+  .soon-wb-eyebrow {
+    display: block;
+    font-family: var(--font-sans);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    color: var(--ice-blue, #C8DEF5);
+    margin-bottom: 0.35rem;
+  }
+
+  .soon-wb-text h3 {
+    font-family: var(--font-serif);
+    font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+    color: #fff;
+    margin: 0;
+  }
+
+  .soon-wb-btn {
+    background: #fff;
+    color: var(--navy, #0C2A6E);
+    flex-shrink: 0;
+  }
+
+  .soon-wb-btn:hover {
+    background: var(--ice-blue, #C8DEF5);
+    color: var(--navy, #0C2A6E);
   }
 
   @media (max-width: 900px) {

@@ -14,12 +14,15 @@
       </span>
       <h1 class="hero-headline" data-i18n="coming.hero.title">ETWAS NEUES ENTSTEHT.</h1>
       <p class="hero-body" data-i18n="coming.hero.description">
-        Wir bauen diamo: eine Plattform für personalisierte Bewegung, Körperwissen und echte Frauengesundheit. App, Guides und Beta sind bald da. Unser Community &amp; Walking Club startet schon jetzt.
+        Wir bauen diamo: eine Plattform für personalisierte Bewegung, Körperwissen und echte Frauengesundheit. Trag dich jetzt auf die Warteliste ein oder starte direkt in unserem Community &amp; Walking Club.
       </p>
       <div class="hero-cta-row">
-        <a href="/#club" class="hero-btn-primary">
-          <span data-i18n="coming.hero.cta.club">Community &amp; Walking Club joinen</span>
+        <button type="button" class="hero-btn-primary" data-open-waitlist>
+          <span data-i18n="coming.hero.cta.waitlist">Auf die Warteliste</span>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+        <a href="/#club" class="hero-btn-secondary" data-i18n="coming.hero.cta.club">
+          Walking Club joinen
         </a>
         <a href="/#vision" class="hero-link-secondary" data-i18n="coming.hero.cta.vision">Was diamo vorhat ↓</a>
       </div>
@@ -152,6 +155,31 @@
     background: var(--ice-blue, #C8DEF5);
     transform: translateY(-2px);
     box-shadow: 0 8px 32px rgba(200,222,245,0.25);
+  }
+
+  .hero-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    padding: 0.95rem 1.85rem;
+    border-radius: 100px;
+    border: 1.5px solid rgba(255,255,255,0.38);
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    color: #fff;
+    text-decoration: none;
+    transition: all 0.25s cubic-bezier(0.16,1,0.3,1);
+  }
+
+  .hero-btn-secondary:hover {
+    background: rgba(255,255,255,0.2);
+    border-color: rgba(255,255,255,0.7);
+    transform: translateY(-2px);
   }
 
   .hero-link-secondary {

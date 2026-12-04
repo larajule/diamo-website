@@ -7,11 +7,12 @@ import ComingSoonVision from '../components/ComingSoonVision.astro';
 import WalkingClub from '../components/WalkingClub.astro';
 import Footer from '../components/Footer.astro';
 import ComingSoonBadgeModal from '../components/ComingSoonBadgeModal.astro';
+import WaitlistModal from '../components/WaitlistModal.astro';
 ---
 
 <Layout
   title="diamo | Coming Soon · Female Health, Longevity & Walking Club"
-  description="diamo entsteht gerade neu: Personalisierte Bewegung, Körperwissen und Female Longevity. Alles Weitere kommt bald. Unserem Community & Walking Club kannst du jetzt schon beitreten."
+  description="diamo entsteht gerade neu: Personalisierte Bewegung, Körperwissen und Female Longevity. Trag dich auf die Warteliste ein oder starte direkt im Community & Walking Club."
   lang="de"
 >
   <AnnouncementTicker />
@@ -22,5 +23,6 @@ import ComingSoonBadgeModal from '../components/ComingSoonBadgeModal.astro';
     <WalkingClub />
   </main>
   <Footer />
+  <WaitlistModal />
   <ComingSoonBadgeModal />
 </Layout>

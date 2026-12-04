@@ -13,16 +13,15 @@
     <div class="modal-content">
       <div class="modal-visual">
         <div class="modal-logo">d.</div>
-        <div class="modal-badge-float">BETA</div>
+        <div class="modal-badge-float" data-i18n="coming.waitlist.badge">WAITLIST</div>
         <div class="modal-glow"></div>
       </div>
       
       <div class="modal-body">
-        <span class="modal-label" data-i18n="modal.label">Beta-Programm</span>
-        <h2 class="modal-title" data-i18n="modal.title">Werde Beta-Testerin</h2>
-        <p class="modal-description" data-i18n="modal.description">
-          Sichere dir deinen exklusiven Platz und gestalte diamo von Anfang an mit.
-          Dein Feedback fließt direkt in die Entwicklung ein.
+        <span class="modal-label" data-i18n="coming.waitlist.label">Warteliste</span>
+        <h2 class="modal-title" data-i18n="coming.waitlist.title">Auf die Warteliste</h2>
+        <p class="modal-description" data-i18n="coming.waitlist.description">
+          Trag dich jetzt auf die Warteliste ein und erfahre als Erste, sobald diamo startet und die ersten Plätze vergeben werden.
         </p>
         
         <form class="modal-form" id="waitlist-form">
@@ -32,13 +31,13 @@
               id="waitlist-email"
               name="email"
               class="modal-input" 
-              placeholder="Deine E-Mail-Adresse"
-              data-i18n-placeholder="modal.placeholder"
+              placeholder="Deine E-Mail"
+              data-i18n-placeholder="coming.waitlist.placeholder"
               required 
               autocomplete="email"
             />
             <button type="submit" class="modal-submit" id="submit-btn">
-              <span class="submit-text" data-i18n="modal.submit">Beta-Zugang sichern</span>
+              <span class="submit-text" data-i18n="coming.waitlist.submit">Platz sichern</span>
               <span class="submit-loading" style="display:none;">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="spinner">
                   <path d="M21 12a9 9 0 1 1-6.219-8.56"/>
@@ -48,14 +47,14 @@
           </div>
           <div id="waitlist-feedback" class="form-feedback"></div>
           <p class="modal-privacy">
-            <span data-i18n="modal.privacy.text">Deine E-Mail nutzen wir für deine Beta-Anmeldung. Mehr unter </span><a href="/datenschutz" class="modal-privacy-link" data-i18n="modal.privacy.link">Datenschutz</a><span data-i18n="modal.privacy.suffix">.</span>
+            <span data-i18n="coming.waitlist.privacy.text">Deine E-Mail nutzen wir nur für die Warteliste. Mehr unter </span><a href="/datenschutz" class="modal-privacy-link" data-i18n="coming.waitlist.privacy.link">Datenschutz</a><span data-i18n="coming.waitlist.privacy.suffix">.</span>
           </p>
         </form>
         
         <div class="modal-success" id="modal-success" style="display:none;">
           <div class="success-icon">✓</div>
-          <h3 data-i18n="modal.success.title">Du bist dabei!</h3>
-          <p data-i18n="modal.success.desc">Wir melden uns bei dir, sobald es losgeht.</p>
+          <h3 data-i18n="coming.waitlist.success.title">Du stehst auf der Liste!</h3>
+          <p data-i18n="coming.waitlist.success.desc">Wir melden uns bei dir, sobald es losgeht.</p>
         </div>
       </div>
     </div>
@@ -352,18 +351,18 @@
   const successMsg = document.getElementById('modal-success');
   const submitBtn = document.getElementById('submit-btn');
 
-  // All signups are beta testers — single source, no ambiguity
+  // All signups go to Firestore 'waitlist' with source 'beta_tester' per security rules
   const FORM_SOURCE = 'beta_tester' as const;
 
-  // Detect page language from the i18n system (html lang attribute)
-  const userLanguage = (document.documentElement.lang === 'de' ? 'de' : 'en') as const;
-
-  // Open modal from any beta-trigger button (data-open-beta OR data-open-waitlist)
+  // Open modal from any trigger button (data-open-beta OR data-open-waitlist)
   document.querySelectorAll('[data-open-beta],[data-open-waitlist]').forEach(el => {
     el.addEventListener('click', (e) => {
       e.preventDefault();
       modal?.classList.add('open');
       document.body.style.overflow = 'hidden';
+      setTimeout(() => {
+        (document.getElementById('waitlist-email') as HTMLInputElement | null)?.focus();
+      }, 150);
     });
   });
 
@@ -403,7 +402,9 @@
     if (!email) {
       if (feedbackDiv) {
         feedbackDiv.className = 'form-feedback feedback-error';
-        feedbackDiv.innerText = 'Bitte gib eine gültige E-Mail-Adresse ein.';
+        feedbackDiv.innerText = document.documentElement.lang === 'de'
+          ? 'Bitte gib eine gültige E-Mail ein.'
+          : 'Please enter a valid email address.';
       }
       if (submitText) (submitText as HTMLElement).style.display = '';
       if (submitLoading) (submitLoading as HTMLElement).style.display = 'none';
@@ -411,12 +412,13 @@
     }
 
     try {
+      const currentLanguage = document.documentElement.lang === 'de' ? 'de' : 'en';
       // Construct a clean payload with exactly the fields the security rules expect
       // source is always 'beta_tester', language is 'de' or 'en'
       const payload: { email: string; source: string; language: string; createdAt: ReturnType<typeof serverTimestamp> } = {
         email: email,
         source: FORM_SOURCE,
-        language: userLanguage,
+        language: currentLanguage,
         createdAt: serverTimestamp(),
       };
       const docRef = await addDoc(collection(db, 'waitlist'), payload);

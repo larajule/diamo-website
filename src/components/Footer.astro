@@ -31,6 +31,7 @@
           <a href="mailto:hello@diamo.club">hello@diamo.club</a>
           <a href="https://www.instagram.com/diamo_club/" target="_blank" rel="noopener noreferrer">@diamo_club</a>
           <a href="https://chat.whatsapp.com/HJWNFDztOniLsqaQhUKAwU" target="_blank" rel="noopener noreferrer" data-i18n="coming.footer.whatsapp">Walking Club (WhatsApp)</a>
+          <button type="button" class="footer-cta-link" data-open-waitlist data-i18n="coming.footer.waitlist">Auf die Warteliste</button>
         </div>
       </div>
     </div>
@@ -136,6 +137,23 @@
   }
 
   .footer-column a:hover {
+    color: var(--white);
+  }
+
+  .footer-cta-link {
+    display: block;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.6);
+    padding: 0.3rem 0;
+    transition: color var(--transition-fast);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: var(--font-sans);
+    text-align: left;
+  }
+
+  .footer-cta-link:hover {
     color: var(--white);
   }
 
