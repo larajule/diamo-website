@@ -8,10 +8,9 @@
     <div class="nav-links" id="nav-links">
       <a href="/#why" class="nav-link" data-i18n="nav.why">the why</a>
       <a href="/#app" class="nav-link" data-i18n="nav.features">the app</a>
-      <a href="/#knowledge" class="nav-link" data-i18n="nav.knowledge">know your body</a>
       <a href="/#club" class="nav-link" data-i18n="nav.club">the club</a>
-      <a href="/#partners" class="nav-link" data-i18n="nav.partners">b2b &amp; partner</a>
-      <a href="/#faq" class="nav-link" data-i18n="nav.faq">faq</a>
+      <a href="/#knowledge" class="nav-link" data-i18n="nav.knowledge">know your body</a>
+      <a href="/#partners" class="nav-link" data-i18n="nav.partners">partners</a>
       <div class="lang-toggle lang-desktop">
         <button class="lang-btn" data-lang="en">EN</button>
         <button class="lang-btn active" data-lang="de">DE</button>
@@ -255,7 +254,7 @@
 
     // On the homepage, use scroll-based section detection
     if (currentPath === '/' || currentPath === '/index.html') {
-      const sections = ['app', 'why', 'knowledge', 'club', 'partners'];
+      const sections = ['why', 'app', 'club', 'knowledge', 'partners'];
       const sectionElements = sections
         .map(id => ({ id, el: document.getElementById(id) }))
         .filter(s => s.el);

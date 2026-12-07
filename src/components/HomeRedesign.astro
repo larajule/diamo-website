@@ -1,0 +1,816 @@
+---
+const stripPhotos = [
+  '/images/walking-club/wc-1.jpg',
+  '/images/walking-club/wc-2.jpg',
+  '/images/walking-club/wc-3.jpg',
+  '/images/walking-club/wc-4.jpg',
+  '/images/walking-club/wc-5.jpg',
+  '/images/walking-club/wc-6.jpg',
+];
+---
+
+<!-- 1. HERO: MOVE LIKE YOU. -->
+<section class="rd-hero" id="hero">
+  <div class="rd-hero-glow rd-hero-glow--blue" aria-hidden="true"></div>
+  <div class="rd-hero-glow rd-hero-glow--lilac" aria-hidden="true"></div>
+  <div class="rd-wrap rd-hero-inner">
+    <span class="rd-eyebrow" data-i18n="rd.hero.eyebrow">FEMALE MOVEMENT &amp; SOCIAL CLUB</span>
+    <h1 class="rd-hero-title" data-i18n="rd.hero.title">Move like you, girl.</h1>
+    <p class="rd-hero-sub" data-i18n="rd.hero.sub">
+      Bewegung, die auf deinen Körper hört. Freundinnen, die mit dir losziehen.
+    </p>
+    <div class="rd-hero-actions">
+      <button type="button" class="rd-btn rd-btn--white" data-open-beta data-i18n="rd.hero.cta">
+        Auf die Warteliste
+      </button>
+      <a href="#app" class="rd-link-light" data-i18n="rd.hero.secondary">App entdecken ↓</a>
+    </div>
+  </div>
+</section>
+
+<!-- 2. PERSONAL FOUNDER LETTER (THE WHY) -->
+<section class="rd-letter" id="why">
+  <div class="rd-wrap rd-letter-grid">
+    <div class="rd-letter-photo">
+      <img src="/images/campaign-hggo.jpg" alt="HOT GIRLS GET OLDER — diamo" loading="lazy" />
+    </div>
+    <div class="rd-letter-copy">
+      <span class="rd-kicker" data-i18n="rd.letter.kicker">THE WHY</span>
+      <h2 class="rd-h2" data-i18n="rd.letter.title">Jeder Tag ist anders. Und genau das ist normal.</h2>
+      <p data-i18n="rd.letter.p1">
+        Zyklus, Hormone, Schlaf und Stress verändern jeden Tag, was du brauchst. <span class="diamo-word">diamo</span> begleitet dich ehrlich, ohne Druck und mit echten Frauen.
+      </p>
+      <div class="rd-dev-bar">
+        <span class="rd-dev-pill">
+          <span class="rd-dev-dot" aria-hidden="true"></span>
+          <span data-i18n="rd.letter.sign">CURRENTLY IN DEVELOPMENT</span>
+        </span>
+        <button type="button" class="rd-dev-cta" data-open-beta data-i18n="rd.letter.cta">Join waitlist →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4-8. INTERACTIVE APP SHOWCASE -->
+<section class="rd-app-stage" id="app">
+  <div class="rd-wrap">
+    <div class="rd-app-head">
+      <span class="rd-kicker" data-i18n="rd.intro.kicker">the app</span>
+      <h2 class="rd-h2-lg" data-i18n="rd.intro.title">Built for longevity &amp; connection.</h2>
+      <p class="rd-lead" data-i18n="rd.intro.sub">
+        Es geht um dich. Und um deine Freundinnen.
+      </p>
+    </div>
+
+    <!-- Interactive Tab Switcher -->
+    <div class="rd-tabs-wrap">
+      <div class="rd-tabs" role="tablist" aria-label="diamo App Bereiche">
+        <button type="button" class="rd-tab active" data-rd-tab="home" role="tab" aria-selected="true">Home</button>
+        <button type="button" class="rd-tab" data-rd-tab="calendar" role="tab" aria-selected="false">Calendar</button>
+        <button type="button" class="rd-tab" data-rd-tab="community" role="tab" aria-selected="false">Community</button>
+        <button type="button" class="rd-tab" data-rd-tab="personal" role="tab" aria-selected="false">Personal</button>
+      </div>
+    </div>
+
+    <!-- Elevated Product Stage -->
+    <div class="rd-stage-card">
+      <div class="rd-panels">
+        <!-- HOME -->
+        <div class="rd-panel active" data-rd-panel="home">
+          <div class="rd-feature-copy">
+            <span class="rd-num">HOME</span>
+            <h3 class="rd-feature-title" data-i18n="rd.home.title">What's good today?</h3>
+            <p class="rd-feature-desc" data-i18n="rd.home.desc">
+              Wearables plus 30 Sek. Check in. Dein Training passt sich jeden Morgen an.
+            </p>
+
+            <!-- Interactive mood toggle -->
+            <div class="rd-mood-box">
+              <span class="rd-mood-label" data-i18n="rd.home.tryLabel">Teste deinen Tag:</span>
+              <div class="rd-mood-btns">
+                <button type="button" class="rd-mood-btn active" data-mood="low" data-i18n="rd.home.moodLow">Wenig Schlaf</button>
+                <button type="button" class="rd-mood-btn" data-mood="high" data-i18n="rd.home.moodHigh">Volle Energie</button>
+              </div>
+              <div class="rd-mood-result" id="rd-mood-result" data-i18n="rd.home.resLow">
+                Empfehlung: 25 Min. Mobility &amp; sanfter Walk. Kein Druck.
+              </div>
+            </div>
+          </div>
+          <div class="rd-phone-col">
+            <div class="rd-phone-glow" aria-hidden="true"></div>
+            <div class="rd-phone">
+              <img src="/images/screen-home.jpg" alt="diamo Home Screen" loading="lazy" />
+            </div>
+            <div class="rd-chip" id="rd-home-chip">
+              <span class="rd-chip-dot"></span>
+              <span id="rd-home-chip-text" data-i18n="rd.home.chipLow">Schlaf 6h · Heute: Mobility</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CALENDAR -->
+        <div class="rd-panel" data-rd-panel="calendar">
+          <div class="rd-feature-copy">
+            <span class="rd-num">CALENDAR</span>
+            <h3 class="rd-feature-title" data-i18n="rd.cal.title">Good plans ahead.</h3>
+            <p class="rd-feature-desc" data-i18n="rd.cal.desc">
+              Gebaut für echte Recovery, Hormone und volle Wochen, girl.
+            </p>
+          </div>
+          <div class="rd-phone-col">
+            <div class="rd-phone-glow" aria-hidden="true"></div>
+            <div class="rd-phone">
+              <img src="/images/screen-calendar.jpg" alt="diamo Calendar Screen" loading="lazy" />
+            </div>
+            <div class="rd-chip">
+              <span class="rd-chip-dot"></span>
+              <span data-i18n="rd.cal.chip">Volle Woche · Automatisch angepasst</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- COMMUNITY -->
+        <div class="rd-panel" data-rd-panel="community">
+          <div class="rd-feature-copy">
+            <span class="rd-num">COMMUNITY</span>
+            <h3 class="rd-feature-title" data-i18n="rd.comm.title">Anyone in?</h3>
+            <p class="rd-feature-desc" data-i18n="rd.comm.desc">
+              Sieh, was deine Freundinnen buchen und join mit einem Tap.
+            </p>
+          </div>
+          <div class="rd-phone-col">
+            <div class="rd-phone-glow" aria-hidden="true"></div>
+            <div class="rd-phone">
+              <img src="/images/screen-community.jpg" alt="diamo Community Screen" loading="lazy" />
+            </div>
+            <div class="rd-chip">
+              <span class="rd-chip-dot"></span>
+              <span data-i18n="rd.comm.chip">3 Freundinnen dabei · Sonntags Walk</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PERSONAL -->
+        <div class="rd-panel" data-rd-panel="personal">
+          <div class="rd-feature-copy">
+            <span class="rd-num">PERSONAL</span>
+            <h3 class="rd-feature-title" data-i18n="rd.pers.title">You make sense.</h3>
+            <p class="rd-feature-desc" data-i18n="rd.pers.desc">
+              Dein Feed zeigt deinen Fortschritt und deinen echten Rhythmus.
+            </p>
+          </div>
+          <div class="rd-phone-col">
+            <div class="rd-phone-glow" aria-hidden="true"></div>
+            <div class="rd-phone">
+              <img src="/images/screen-personal.jpg" alt="diamo Personal Screen" loading="lazy" />
+            </div>
+            <div class="rd-chip">
+              <span class="rd-chip-dot"></span>
+              <span data-i18n="rd.pers.chip">4 Wochen Muster · Klar im Feed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rd-app-cta">
+      <button type="button" class="rd-btn rd-btn--navy" data-open-beta data-i18n="rd.app.cta">
+        Jetzt auf die Warteliste →
+      </button>
+    </div>
+  </div>
+</section>
+
+<style>
+  :global(.diamo-word) {
+    font-family: var(--font-serif);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    text-transform: lowercase;
+    font-style: normal;
+  }
+
+  .rd-wrap {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+
+  .rd-eyebrow {
+    display: inline-block;
+    font-family: var(--font-sans);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #C8DEF5;
+    margin-bottom: 1.1rem;
+  }
+
+  .rd-kicker {
+    display: inline-block;
+    font-family: var(--font-sans);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #2C7AFF;
+    margin-bottom: 0.85rem;
+  }
+
+  /* 1. Hero */
+  .rd-hero {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(150deg, #071947 0%, #0C2A6E 48%, #1C4ED8 100%);
+    padding: 5.5rem 0 5rem;
+    color: #fff;
+  }
+
+  .rd-hero-glow {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(95px);
+    pointer-events: none;
+  }
+
+  .rd-hero-glow--blue {
+    width: 520px;
+    height: 520px;
+    top: -120px;
+    right: -100px;
+    background: rgba(44, 122, 255, 0.38);
+  }
+
+  .rd-hero-glow--lilac {
+    width: 420px;
+    height: 420px;
+    bottom: -140px;
+    left: -80px;
+    background: rgba(155, 139, 203, 0.24);
+  }
+
+  .rd-hero-inner {
+    position: relative;
+    z-index: 1;
+    max-width: 780px;
+  }
+
+  .rd-hero-title {
+    font-family: var(--font-serif);
+    font-size: clamp(3.4rem, 9vw, 6.5rem);
+    font-weight: 700;
+    color: #fff;
+    line-height: 0.96;
+    letter-spacing: -0.03em;
+    margin: 0 0 1.4rem;
+  }
+
+  .rd-hero-sub {
+    font-family: var(--font-sans);
+    font-size: clamp(1.05rem, 2vw, 1.25rem);
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.84);
+    max-width: 540px;
+    margin: 0 0 2.25rem;
+  }
+
+  .rd-hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+
+  .rd-btn {
+    font-family: var(--font-sans);
+    font-size: 0.92rem;
+    font-weight: 600;
+    padding: 0.92rem 1.85rem;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.2s ease;
+  }
+
+  .rd-btn:hover { transform: translateY(-2px); }
+
+  .rd-btn--white {
+    background: #fff;
+    color: #0C2A6E;
+  }
+
+  .rd-btn--navy {
+    background: #0C2A6E;
+    color: #fff;
+  }
+
+  .rd-btn--navy:hover {
+    background: #2C7AFF;
+  }
+
+  .rd-link-light {
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 600;
+    font-size: 0.92rem;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  /* 2. Glassy Blue Strip */
+  .rd-strip {
+    background: linear-gradient(180deg, #E3EEFF 0%, #EEF5FF 55%, #FCFBF7 100%);
+    padding: 2.75rem 0 3rem;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(44, 122, 255, 0.1);
+  }
+
+  .rd-strip-head {
+    text-align: center;
+    max-width: 780px;
+    margin: 0 auto 1.6rem;
+    padding: 0 1.5rem;
+  }
+
+  .rd-strip-kicker {
+    display: inline-block;
+    font-family: var(--font-sans);
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #2C7AFF;
+    margin-bottom: 0.45rem;
+  }
+
+  .rd-strip-slogan {
+    font-family: var(--font-serif);
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    font-weight: 700;
+    color: #0C2A6E;
+    letter-spacing: -0.02em;
+    margin: 0;
+  }
+
+  .rd-strip-slogan em {
+    font-style: italic;
+    color: #2C7AFF;
+  }
+
+  .rd-strip-track {
+    display: flex;
+    gap: 1rem;
+    width: max-content;
+    animation: rd-scroll 38s linear infinite;
+  }
+
+  .rd-strip-item {
+    width: 150px;
+    height: 192px;
+    border-radius: 12px;
+    overflow: hidden;
+    flex-shrink: 0;
+    border: none;
+    box-shadow: 0 14px 32px rgba(6, 16, 44, 0.32);
+    transition: transform 0.25s ease;
+  }
+
+  .rd-strip-item:hover {
+    transform: translateY(-4px);
+  }
+
+  .rd-strip-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+  }
+
+  @keyframes rd-scroll {
+    0% { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(-33.333%, 0, 0); }
+  }
+
+  /* 3. Founder Letter (THE WHY) */
+  .rd-letter {
+    background: #FCFBF7;
+    padding: 5.5rem 0 6rem;
+  }
+
+  .rd-letter-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 4rem;
+    align-items: center;
+  }
+
+  .rd-letter-photo {
+    border-radius: 16px;
+    overflow: hidden;
+    aspect-ratio: 4 / 4.6;
+    box-shadow: 0 24px 60px rgba(12, 42, 110, 0.12);
+  }
+
+  .rd-letter-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .rd-h2 {
+    font-family: var(--font-serif);
+    font-size: clamp(2rem, 3.6vw, 2.9rem);
+    color: #0C2A6E;
+    line-height: 1.12;
+    margin-bottom: 1.4rem;
+  }
+
+  .rd-letter-copy p {
+    font-family: var(--font-sans);
+    font-size: 1.02rem;
+    line-height: 1.75;
+    color: rgba(12, 42, 110, 0.78);
+    margin-bottom: 1.1rem;
+  }
+
+  .rd-dev-bar {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    flex-wrap: wrap;
+    margin-top: 1.25rem;
+  }
+
+  .rd-dev-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.48rem 0.95rem;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #EEF4FF 0%, #E3EEFF 100%);
+    border: 1px solid rgba(44, 122, 255, 0.22);
+    font-family: var(--font-sans);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #0C2A6E;
+  }
+
+  .rd-dev-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #2C7AFF;
+    box-shadow: 0 0 0 3px rgba(44, 122, 255, 0.18);
+  }
+
+  .rd-dev-cta {
+    background: #0C2A6E;
+    color: #fff;
+    border: none;
+    border-radius: 999px;
+    padding: 0.52rem 1.1rem;
+    font-family: var(--font-sans);
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+
+  .rd-dev-cta:hover {
+    background: #2C7AFF;
+    transform: translateY(-1px);
+  }
+
+  /* 4-8. Interactive App Stage */
+  .rd-app-stage {
+    background: linear-gradient(180deg, #E8F1FF 0%, #F2F6FF 55%, #EAE6F8 100%);
+    padding: 5.5rem 0 6rem;
+    border-top: 1px solid rgba(44, 122, 255, 0.1);
+    border-bottom: 1px solid rgba(44, 122, 255, 0.1);
+  }
+
+  .rd-app-head {
+    text-align: center;
+    max-width: 660px;
+    margin: 0 auto 2.5rem;
+  }
+
+  .rd-h2-lg {
+    font-family: var(--font-serif);
+    font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+    color: #0C2A6E;
+    line-height: 1.08;
+    margin-bottom: 0.9rem;
+  }
+
+  .rd-lead {
+    font-family: var(--font-sans);
+    font-size: 1.04rem;
+    color: rgba(12, 42, 110, 0.7);
+  }
+
+  .rd-tabs-wrap {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2.25rem;
+  }
+
+  .rd-tabs {
+    display: inline-flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    padding: 0.35rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    box-shadow: 0 8px 24px rgba(12, 42, 110, 0.06);
+  }
+
+  .rd-tab {
+    font-family: var(--font-sans);
+    font-size: 0.84rem;
+    font-weight: 600;
+    padding: 0.6rem 1.2rem;
+    border-radius: 999px;
+    border: none;
+    background: transparent;
+    color: rgba(12, 42, 110, 0.68);
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .rd-tab:hover {
+    color: #0C2A6E;
+  }
+
+  .rd-tab.active {
+    background: #0C2A6E;
+    color: #fff;
+    box-shadow: 0 6px 16px rgba(12, 42, 110, 0.2);
+  }
+
+  .rd-stage-card {
+    max-width: 960px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.78);
+    border: 1px solid rgba(255, 255, 255, 0.96);
+    border-radius: 32px;
+    padding: 3rem 3.25rem;
+    box-shadow: 0 28px 70px rgba(12, 42, 110, 0.08);
+  }
+
+  .rd-panel {
+    display: none;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+  }
+
+  .rd-panel.active {
+    display: grid;
+  }
+
+  .rd-num {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    color: #2C7AFF;
+    margin-bottom: 0.75rem;
+  }
+
+  .rd-feature-title {
+    font-family: var(--font-serif);
+    font-size: clamp(2.1rem, 3.8vw, 3.1rem);
+    color: #0C2A6E;
+    line-height: 1.08;
+    margin-bottom: 0.9rem;
+  }
+
+  .rd-feature-desc {
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.7;
+    color: rgba(12, 42, 110, 0.74);
+    max-width: 440px;
+  }
+
+  .rd-mood-box {
+    margin-top: 1.5rem;
+    padding: 1.1rem 1.25rem;
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    border-radius: 14px;
+    box-shadow: 0 10px 28px rgba(12, 42, 110, 0.06);
+    max-width: 420px;
+  }
+
+  .rd-mood-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #2C7AFF;
+    margin-bottom: 0.6rem;
+  }
+
+  .rd-mood-btns {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .rd-mood-btn {
+    font-family: var(--font-sans);
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.4rem 0.85rem;
+    border-radius: 999px;
+    border: 1px solid rgba(12, 42, 110, 0.16);
+    background: #FCFBF7;
+    color: #0C2A6E;
+    cursor: pointer;
+  }
+
+  .rd-mood-btn.active {
+    background: #2C7AFF;
+    border-color: #2C7AFF;
+    color: #fff;
+  }
+
+  .rd-mood-result {
+    font-family: var(--font-sans);
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #0C2A6E;
+  }
+
+  .rd-float-note {
+    margin-top: 1.5rem;
+    display: inline-flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    padding: 0.85rem 1.2rem;
+    background: #fff;
+    border-left: 3px solid #2C7AFF;
+    border-radius: 8px;
+    box-shadow: 0 12px 28px rgba(12, 42, 110, 0.08);
+  }
+
+  .rd-float-note span {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #2C7AFF;
+  }
+
+  .rd-float-note strong {
+    font-size: 0.94rem;
+    color: #0C2A6E;
+  }
+
+  .rd-phone-col {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    padding: 0.5rem 0 1.25rem;
+  }
+
+  .rd-phone-glow {
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(44, 122, 255, 0.22) 0%, rgba(155, 139, 203, 0.12) 45%, transparent 72%);
+    filter: blur(28px);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .rd-phone {
+    position: relative;
+    z-index: 1;
+    width: 238px;
+    border-radius: 32px;
+    overflow: hidden;
+    border: 7px solid #101828;
+    box-shadow: 0 24px 60px rgba(12, 42, 110, 0.18);
+    background: #fff;
+  }
+
+  .rd-chip {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    white-space: nowrap;
+    padding: 0.55rem 1rem;
+    border-radius: 999px;
+    background: #fff;
+    border: 1px solid rgba(44, 122, 255, 0.2);
+    box-shadow: 0 12px 28px rgba(12, 42, 110, 0.14);
+    font-family: var(--font-sans);
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #0C2A6E;
+  }
+
+  .rd-chip-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #2C7AFF;
+    flex-shrink: 0;
+  }
+
+  .rd-phone img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .rd-app-cta {
+    text-align: center;
+    margin-top: 3rem;
+  }
+
+  @media (max-width: 860px) {
+    .rd-letter-grid,
+    .rd-panel.active {
+      grid-template-columns: 1fr;
+      gap: 2.25rem;
+    }
+
+    .rd-stage-card {
+      padding: 2rem 1.4rem;
+      border-radius: 24px;
+    }
+  }
+</style>
+
+<script>
+  // Interactive 4-tab App Showcase
+  const tabs = document.querySelectorAll('[data-rd-tab]');
+  const panels = document.querySelectorAll('[data-rd-panel]');
+  tabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const target = tab.getAttribute('data-rd-tab');
+      tabs.forEach((t) => {
+        const isMatch = t.getAttribute('data-rd-tab') === target;
+        t.classList.toggle('active', isMatch);
+        t.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+      });
+      panels.forEach((p) => {
+        p.classList.toggle('active', p.getAttribute('data-rd-panel') === target);
+      });
+    });
+  });
+
+  // Interactive Home Mood Preview
+  const moodBtns = document.querySelectorAll('[data-mood]');
+  const moodResult = document.getElementById('rd-mood-result');
+  const homeChipText = document.getElementById('rd-home-chip-text');
+  moodBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const mood = btn.getAttribute('data-mood');
+      moodBtns.forEach((b) => b.classList.toggle('active', b.getAttribute('data-mood') === mood));
+      const isEn = document.documentElement.lang === 'en';
+      if (mood === 'low') {
+        if (moodResult) {
+          moodResult.textContent = isEn
+            ? 'Suggested: 25 min Mobility & gentle walk. Zero guilt.'
+            : 'Empfehlung: 25 Min. Mobility & sanfter Walk. Kein Druck.';
+        }
+        if (homeChipText) {
+          homeChipText.textContent = isEn
+            ? 'Sleep 6h · Today: Mobility'
+            : 'Schlaf 6h · Heute: Mobility';
+        }
+      } else {
+        if (moodResult) {
+          moodResult.textContent = isEn
+            ? 'Suggested: 40 min Strength session. Ready to push.'
+            : 'Empfehlung: 40 Min. Krafttraining. Heute volle Power.';
+        }
+        if (homeChipText) {
+          homeChipText.textContent = isEn
+            ? 'Energy 92% · Today: Strength'
+            : 'Energie 92% · Heute: Kraft';
+        }
+      }
+    });
+  });
+</script>

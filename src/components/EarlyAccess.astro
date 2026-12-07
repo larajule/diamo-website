@@ -1,15 +1,12 @@
 ---
 ---
 <section class="earlyaccess" id="early-access">
-  <div class="earlyaccess-bg" aria-hidden="true">
-    <img src="/images/campaign-long-game.jpg" alt="" class="earlyaccess-img" />
-    <div class="earlyaccess-overlay"></div>
-  </div>
+  <div class="ea-glow ea-glow--blue" aria-hidden="true"></div>
+  <div class="ea-glow ea-glow--lilac" aria-hidden="true"></div>
   <div class="container earlyaccess-content">
-    <span class="section-label" data-i18n="earlyaccess.label">COMING SOON · WAITLIST</span>
+    <span class="section-label" data-i18n="earlyaccess.label">COMING SOON</span>
     <h2 class="earlyaccess-headline" data-i18n="earlyaccess.headline">BALD DA. JETZT AUF DIE LISTE.</h2>
-    <p class="earlyaccess-sub" data-i18n="earlyaccess.sub">Die App entsteht gerade.</p>
-    <p class="earlyaccess-desc" data-i18n="earlyaccess.desc">Trag dich auf die Warteliste ein und erfahre als Erste, sobald diamo startet.</p>
+    <p class="earlyaccess-sub" data-i18n="earlyaccess.sub">Die App entsteht gerade. Trag dich auf die Warteliste ein.</p>
     <button class="earlyaccess-btn" data-open-beta data-i18n="earlyaccess.cta">AUF DIE WARTELISTE.</button>
     <p class="earlyaccess-privacy">
       <span data-i18n="earlyaccess.privacy">No spam. We handle your data carefully. See our </span><a href="/datenschutz" class="earlyaccess-privacy-link" data-i18n="earlyaccess.privacy.link">Privacy Policy</a>.
@@ -20,38 +17,34 @@
 <style>
   .earlyaccess {
     position: relative;
-    background: #0C2A6E;
-    padding: 10rem 2rem;
+    background: linear-gradient(150deg, #1644B8 0%, #2C7AFF 55%, #5E9EFF 100%);
+    padding: 4.25rem 2rem;
     text-align: center;
     overflow: hidden;
   }
 
-  /* Background photo */
-  .earlyaccess-bg {
+  .ea-glow {
     position: absolute;
-    inset: 0;
+    border-radius: 50%;
+    filter: blur(90px);
+    pointer-events: none;
     z-index: 0;
   }
 
-  .earlyaccess-img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center 30%;
-    display: block;
-    opacity: 0.35;
-    mix-blend-mode: luminosity;
+  .ea-glow--blue {
+    width: 460px;
+    height: 460px;
+    top: -120px;
+    right: -80px;
+    background: rgba(44, 122, 255, 0.36);
   }
 
-  .earlyaccess-overlay {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(
-      to bottom,
-      rgba(12, 42, 110, 0.6) 0%,
-      rgba(12, 42, 110, 0.5) 40%,
-      rgba(12, 42, 110, 0.75) 100%
-    );
+  .ea-glow--lilac {
+    width: 380px;
+    height: 380px;
+    bottom: -120px;
+    left: -80px;
+    background: rgba(155, 139, 203, 0.24);
   }
 
   .earlyaccess-content {

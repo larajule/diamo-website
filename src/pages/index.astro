@@ -1,65 +1,104 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import Navbar from '../components/Navbar.astro';
 import AnnouncementTicker from '../components/AnnouncementTicker.astro';
-import Hero from '../components/Hero.astro';
-import WalkingClubBanner from '../components/WalkingClubBanner.astro';
-import Manifesto from '../components/Manifesto.astro';
-import AppTeaser from '../components/AppTeaser.astro';
-import KnowYourBody from '../components/KnowYourBody.astro';
+import Navbar from '../components/Navbar.astro';
+import HomeRedesign from '../components/HomeRedesign.astro';
 import WalkingClub from '../components/WalkingClub.astro';
-import PartnerB2B from '../components/PartnerB2B.astro';
 import EarlyAccess from '../components/EarlyAccess.astro';
-import FAQ from '../components/FAQ.astro';
+import KnowYourBody from '../components/KnowYourBody.astro';
+import PartnerB2B from '../components/PartnerB2B.astro';
 import Footer from '../components/Footer.astro';
+import ComingSoonBadgeModal from '../components/ComingSoonBadgeModal.astro';
 import WaitlistModal from '../components/WaitlistModal.astro';
 import BetaApplyModals from '../components/BetaApplyModals.astro';
 import PartnerModals from '../components/PartnerModals.astro';
-import ComingSoonBadgeModal from '../components/ComingSoonBadgeModal.astro';
 ---
-
-<style>
-/* Editorial pause — white breathing space between Hero and Manifesto */
-.editorial-pause {
-  background: var(--ivory, #FCFBF7);
-  padding: 7rem 2rem 8rem;
-  text-align: center;
-  position: relative;
-}
-.pause-statement {
-  font-family: var(--font-serif);
-  font-size: clamp(1.6rem, 3.5vw, 2.6rem);
-  font-weight: 400;
-  font-style: italic;
-  color: var(--navy, #0C2A6E);
-  letter-spacing: -0.02em;
-  line-height: 1.25;
-  margin: 0 auto;
-  max-width: 620px;
-  opacity: 0.75;
-}
-@media (max-width: 768px) {
-  .editorial-pause { padding: 5rem 1.5rem 6rem; }
-}
-</style>
 
 <Layout>
   <AnnouncementTicker />
   <Navbar />
   <main>
-    <Hero />
-    <WalkingClubBanner />
-    <Manifesto />
-    <AppTeaser />
-    <KnowYourBody />
+    <!-- Sections 1-9: Hero, Strip, Founder Letter, App Intro, Home, Calendar, Community, Personal, Manifesto -->
+    <HomeRedesign />
+    <!-- Section 10: Real world community and Girls Walking Club -->
     <WalkingClub />
+    <!-- Section 11: Early access -->
     <EarlyAccess />
-    <FAQ />
+    <!-- Section 12: Know your body and scientific background -->
+    <KnowYourBody />
+    <!-- Section 13: Companies and partners -->
     <PartnerB2B />
+    <!-- Bottom Ticker: JOIN US. OR MISS US. -->
+    <div class="bottom-ticker" aria-hidden="true">
+      <div class="bottom-ticker-track">
+        <div class="bottom-ticker-group">
+          <span>JOIN US. OR MISS US. ✦</span>
+          <span>JOIN US. OR MISS US. ✦</span>
+          <span>JOIN US. OR MISS US. ✦</span>
+          <span>JOIN US. OR MISS US. ✦</span>
+          <span>JOIN US. OR MISS US. ✦</span>
+          <span>JOIN US. OR MISS US. ✦</span>
+          <span>JOIN US. OR MISS US. ✦</span>
+          <span>JOIN US. OR MISS US. ✦</span>
+        </div>
+        <div class="bottom-ticker-group">
+          <span>JOIN US. OR MISS US. ✦</span>
+          <span>JOIN US. OR MISS US. ✦</span>
+          <span>JOIN US. OR MISS US. ✦</span>
+          <span>JOIN US. OR MISS US. ✦</span>
+          <span>JOIN US. OR MISS US. ✦</span>
+          <span>JOIN US. OR MISS US. ✦</span>
+          <span>JOIN US. OR MISS US. ✦</span>
+          <span>JOIN US. OR MISS US. ✦</span>
+        </div>
+      </div>
+    </div>
   </main>
+  <!-- Section 14: Footer -->
   <Footer />
+  <ComingSoonBadgeModal />
   <WaitlistModal />
   <BetaApplyModals />
   <PartnerModals />
-  <ComingSoonBadgeModal />
 </Layout>
+
+<style>
+  .bottom-ticker {
+    background: var(--electric-blue, #2C7AFF);
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 0.65rem 0;
+  }
+
+  .bottom-ticker-track {
+    display: flex;
+    width: max-content;
+    animation: bottom-ticker-scroll 30s linear infinite;
+    will-change: transform;
+  }
+
+  .bottom-ticker-group {
+    display: flex;
+    flex-shrink: 0;
+  }
+
+  .bottom-ticker-group span {
+    font-family: var(--font-sans, 'Inter', sans-serif);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    color: #fff;
+    text-transform: uppercase;
+    padding-right: 2.5rem;
+    white-space: nowrap;
+  }
+
+  @keyframes bottom-ticker-scroll {
+    0% { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(-50%, 0, 0); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .bottom-ticker-track { animation: none; }
+  }
+</style>
