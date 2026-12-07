@@ -1,10 +1,39 @@
 ---
 ---
 <section class="appteaser" id="app">
-  <div class="container">
+  <!-- Full-width moving Coming Soon banner -->
+  <div class="appteaser-marquee" aria-hidden="true">
+    <div class="appteaser-marquee-track">
+      <span class="appteaser-marquee-text" data-i18n="appteaser.marquee">COMING SOON ✦ DIE APP ENTSTEHT GERADE ✦ KONZEPT VORSCHAU ✦ NUR WARTELISTE ✦</span>
+      <span class="appteaser-marquee-text" data-i18n="appteaser.marquee">COMING SOON ✦ DIE APP ENTSTEHT GERADE ✦ KONZEPT VORSCHAU ✦ NUR WARTELISTE ✦</span>
+      <span class="appteaser-marquee-text" data-i18n="appteaser.marquee">COMING SOON ✦ DIE APP ENTSTEHT GERADE ✦ KONZEPT VORSCHAU ✦ NUR WARTELISTE ✦</span>
+      <span class="appteaser-marquee-text" data-i18n="appteaser.marquee">COMING SOON ✦ DIE APP ENTSTEHT GERADE ✦ KONZEPT VORSCHAU ✦ NUR WARTELISTE ✦</span>
+    </div>
+  </div>
+
+  <div class="container appteaser-inner">
     <div class="appteaser-header">
       <span class="section-label" data-i18n="appteaser.label">the app</span>
-      <h2 class="appteaser-headline" data-i18n="appteaser.headline">SAME GIRL. DIFFERENT DAY.</h2>
+      <h2 class="appteaser-headline" data-i18n="appteaser.headline">SO FÜHLT SICH TRAINING AN, WENN ES PASST.</h2>
+    </div>
+
+    <!-- 3-step straight-to-the-point overview -->
+    <div class="appteaser-steps">
+      <div class="appteaser-step">
+        <span class="step-num">01 · UNDERSTOOD</span>
+        <strong data-i18n="appteaser.step1.title">Dein Tag zählt</strong>
+        <p data-i18n="appteaser.step1.desc">Wenig Energie? Mobility statt Druck. Vollgas? Dann go.</p>
+      </div>
+      <div class="appteaser-step">
+        <span class="step-num">02 · MOVE TOGETHER</span>
+        <strong data-i18n="appteaser.step2.title">Sieh deine Freundinnen</strong>
+        <p data-i18n="appteaser.step2.desc">Teile deine Session und sieh direkt, wer heute mitzieht.</p>
+      </div>
+      <div class="appteaser-step">
+        <span class="step-num">03 · REAL LIFE</span>
+        <strong data-i18n="appteaser.step3.title">diamo Club vor Ort</strong>
+        <p data-i18n="appteaser.step3.desc">Jeden 1. Sonntag in Köln gemeinsam raus.</p>
+      </div>
     </div>
 
     <!-- Tab nav -->
@@ -85,7 +114,7 @@
     </div>
 
     <div class="appteaser-cta">
-      <button class="btn-get-access" data-open-beta data-i18n="appteaser.cta">Get Early Access</button>
+      <button class="btn-get-access" data-open-beta data-i18n="appteaser.cta">Auf die Warteliste</button>
     </div>
 
     <!-- Movement Pillars -->
@@ -132,13 +161,104 @@
 
 <style>
   .appteaser {
-    background: var(--ivory, #FCFBF7);
-    padding: 7rem 2rem 6rem;
+    background: linear-gradient(180deg, #E2EDFF 0%, #EDF4FF 55%, #DCE9FC 100%);
+    padding: 0 0 6.5rem;
+    position: relative;
+    overflow: hidden;
+    border-top: 1px solid rgba(12, 42, 110, 0.08);
+    border-bottom: 1px solid rgba(12, 42, 110, 0.08);
+  }
+
+  .appteaser-marquee {
+    background: var(--navy, #0C2A6E);
+    padding: 0.7rem 0;
+    overflow: hidden;
+    white-space: nowrap;
+    margin-bottom: 4.5rem;
+  }
+
+  .appteaser-marquee-track {
+    display: inline-flex;
+    animation: appteaser-scroll 28s linear infinite;
+    will-change: transform;
+  }
+
+  .appteaser-marquee-text {
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #C8DEF5;
+    padding-right: 3rem;
+  }
+
+  @keyframes appteaser-scroll {
+    0% { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(-50%, 0, 0); }
+  }
+
+  .appteaser-inner {
+    padding: 0 2rem;
   }
 
   .appteaser-header {
     text-align: center;
-    margin-bottom: 3.5rem;
+    margin-bottom: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .appteaser-steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+    max-width: 920px;
+    margin: 0 auto 3rem;
+  }
+
+  .appteaser-step {
+    background: rgba(255, 255, 255, 0.82);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    border-radius: 18px;
+    padding: 1.35rem 1.4rem;
+    text-align: left;
+    box-shadow: 0 12px 30px rgba(12, 42, 110, 0.06);
+  }
+
+  .step-num {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--electric-blue, #2C7AFF);
+    margin-bottom: 0.45rem;
+  }
+
+  .appteaser-step strong {
+    display: block;
+    font-family: var(--font-sans);
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: var(--navy, #0C2A6E);
+    margin-bottom: 0.3rem;
+  }
+
+  .appteaser-step p {
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: rgba(12, 42, 110, 0.65);
+    margin: 0;
+  }
+
+  @media (max-width: 768px) {
+    .appteaser-steps {
+      grid-template-columns: 1fr;
+    }
   }
 
   .appteaser-headline {
@@ -288,6 +408,26 @@
   .appteaser-cta {
     text-align: center;
     margin-top: 4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.65rem;
+  }
+
+  .appteaser-cta-note {
+    font-family: var(--font-sans);
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: rgba(12, 42, 110, 0.55);
+    margin: 0;
+  }
+
+  .appteaser-preview-note {
+    font-family: var(--font-sans);
+    font-size: 0.88rem;
+    color: rgba(12, 42, 110, 0.58);
+    margin: 0.75rem auto 0;
+    max-width: 520px;
   }
 
   .btn-get-access {

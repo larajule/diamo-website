@@ -1,30 +1,28 @@
 ---
 ---
 <section class="hero" id="hero">
-  <div class="hero-bg">
-    <img src="/images/hero-campaign.jpg" alt="diamo coming soon" class="hero-img" />
-    <div class="hero-gradient"></div>
+  <div class="hero-bg" aria-hidden="true">
+    <div class="hero-blue-fade"></div>
+    <div class="hero-orb hero-orb--1"></div>
+    <div class="hero-orb hero-orb--2"></div>
   </div>
 
   <div class="hero-content">
     <div class="hero-text">
-      <span class="hero-label">
+      <span class="hero-label" data-i18n="hero.badge">
         <span class="hero-label-dot"></span>
-        <span data-i18n="coming.hero.badge">COMING SOON · FEMALE HEALTH &amp; LONGEVITY</span>
+        FEMALE HEALTH &amp; LONGEVITY
       </span>
-      <h1 class="hero-headline" data-i18n="coming.hero.title">ETWAS NEUES ENTSTEHT.</h1>
-      <p class="hero-body" data-i18n="coming.hero.description">
-        Wir bauen diamo: eine Plattform für personalisierte Bewegung, Körperwissen und echte Frauengesundheit. Trag dich jetzt auf die Warteliste ein oder starte direkt in unserem Community &amp; Walking Club.
+      <h1 class="hero-headline" data-i18n="hero.title">MOVE PERSONALIZED TO YOUR BODY. <em>MOVE TOGETHER.</em></h1>
+      <p class="hero-body" data-i18n="hero.description">
+        diamo passt dein Training an Zyklus, Energie und Schlaf an und zeigt dir, wer aus deiner Community heute mitzieht.
       </p>
       <div class="hero-cta-row">
-        <button type="button" class="hero-btn-primary" data-open-waitlist>
-          <span data-i18n="coming.hero.cta.waitlist">Auf die Warteliste</span>
+        <button type="button" class="hero-btn-primary" data-open-beta>
+          <span data-i18n="hero.cta.beta">Auf die Warteliste</span>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </button>
-        <a href="/#club" class="hero-btn-secondary" data-i18n="coming.hero.cta.club">
-          Walking Club joinen
-        </a>
-        <a href="/#vision" class="hero-link-secondary" data-i18n="coming.hero.cta.vision">Was diamo vorhat ↓</a>
+        <a href="/#app" class="hero-link-secondary" data-i18n="hero.cta.app">App Preview ↓</a>
       </div>
     </div>
   </div>
@@ -33,7 +31,7 @@
 <style>
   .hero {
     position: relative;
-    min-height: calc(100svh - 108px);
+    min-height: 100svh;
     display: flex;
     align-items: flex-end;
     overflow: hidden;
@@ -45,24 +43,39 @@
     z-index: 0;
   }
 
-  .hero-img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center 20%;
-    display: block;
-  }
-
-  .hero-gradient {
+  .hero-blue-fade {
     position: absolute;
     inset: 0;
     background: linear-gradient(
-      to bottom,
-      rgba(0,10,30,0.12) 0%,
-      rgba(0,10,30,0.22) 35%,
-      rgba(0,10,30,0.72) 65%,
-      rgba(0,10,30,0.92) 100%
+      150deg,
+      #06143A 0%,
+      #0C2A6E 45%,
+      #163FA8 78%,
+      #2C7AFF 100%
     );
+  }
+
+  .hero-orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(90px);
+    pointer-events: none;
+  }
+
+  .hero-orb--1 {
+    width: 520px;
+    height: 520px;
+    top: -120px;
+    right: -100px;
+    background: rgba(120, 175, 255, 0.28);
+  }
+
+  .hero-orb--2 {
+    width: 440px;
+    height: 440px;
+    bottom: -140px;
+    left: -80px;
+    background: rgba(44, 122, 255, 0.32);
   }
 
   .hero-content {
@@ -75,34 +88,33 @@
   }
 
   .hero-text {
-    max-width: 660px;
+    max-width: 640px;
   }
 
   .hero-label {
     display: inline-flex;
     align-items: center;
-    gap: 0.55rem;
+    gap: 0.5rem;
     font-family: var(--font-sans);
-    font-size: 0.68rem;
+    font-size: 0.65rem;
     font-weight: 700;
     letter-spacing: 0.18em;
     text-transform: uppercase;
     color: #fff;
-    background: rgba(44, 122, 255, 0.32);
-    border: 1px solid rgba(44, 122, 255, 0.5);
+    background: rgba(44, 122, 255, 0.28);
+    border: 1px solid rgba(44, 122, 255, 0.4);
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
-    padding: 0.45rem 1rem;
+    padding: 0.4rem 0.9rem;
     border-radius: 100px;
     margin-bottom: 1.75rem;
   }
 
   .hero-label-dot {
-    width: 6px;
-    height: 6px;
+    width: 5px;
+    height: 5px;
     border-radius: 50%;
     background: var(--electric-blue, #2C7AFF);
-    box-shadow: 0 0 10px rgba(44, 122, 255, 0.9);
     flex-shrink: 0;
   }
 
@@ -111,7 +123,7 @@
     font-size: clamp(2.6rem, 6vw, 5rem);
     font-weight: 700;
     color: #fff;
-    line-height: 1.02;
+    line-height: 1.0;
     letter-spacing: -0.02em;
     margin-bottom: 1.5rem;
   }
@@ -120,14 +132,14 @@
     font-family: var(--font-sans);
     font-size: 1.05rem;
     line-height: 1.65;
-    color: rgba(255,255,255,0.78);
+    color: rgba(255,255,255,0.72);
     margin-bottom: 2.25rem;
-    max-width: 520px;
+    max-width: 480px;
   }
 
   .hero-cta-row {
     display: flex;
-    gap: 1.25rem;
+    gap: 1rem;
     flex-wrap: wrap;
     align-items: center;
   }
@@ -135,7 +147,7 @@
   .hero-btn-primary {
     display: inline-flex;
     align-items: center;
-    gap: 0.6rem;
+    gap: 0.5rem;
     font-family: var(--font-sans);
     font-size: 0.9rem;
     font-weight: 700;
@@ -145,7 +157,6 @@
     border: none;
     background: #fff;
     color: var(--navy, #0C2A6E);
-    text-decoration: none;
     cursor: pointer;
     transition: all 0.25s cubic-bezier(0.16,1,0.3,1);
     box-shadow: 0 4px 20px rgba(255,255,255,0.15);
@@ -154,50 +165,21 @@
   .hero-btn-primary:hover {
     background: var(--ice-blue, #C8DEF5);
     transform: translateY(-2px);
-    box-shadow: 0 8px 32px rgba(200,222,245,0.25);
-  }
-
-  .hero-btn-secondary {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    font-family: var(--font-sans);
-    font-size: 0.9rem;
-    font-weight: 600;
-    letter-spacing: 0.02em;
-    padding: 0.95rem 1.85rem;
-    border-radius: 100px;
-    border: 1.5px solid rgba(255,255,255,0.38);
-    background: rgba(255,255,255,0.1);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
-    color: #fff;
-    text-decoration: none;
-    transition: all 0.25s cubic-bezier(0.16,1,0.3,1);
-  }
-
-  .hero-btn-secondary:hover {
-    background: rgba(255,255,255,0.2);
-    border-color: rgba(255,255,255,0.7);
-    transform: translateY(-2px);
+    box-shadow: 0 8px 32px rgba(200,222,245,0.2);
   }
 
   .hero-link-secondary {
     font-family: var(--font-sans);
-    font-size: 0.9rem;
+    font-size: 0.88rem;
     font-weight: 500;
-    color: rgba(255,255,255,0.7);
+    color: rgba(255,255,255,0.6);
     text-decoration: none;
     transition: color 0.2s;
   }
-
-  .hero-link-secondary:hover {
-    color: #fff;
-  }
+  .hero-link-secondary:hover { color: rgba(255,255,255,0.9); }
 
   @media (max-width: 768px) {
-    .hero { min-height: 82svh; }
-    .hero-content { padding: 2.5rem 1.5rem 3.5rem; }
+    .hero-content { padding: 2rem 1.5rem 4rem; }
     .hero-text { max-width: 100%; }
     .hero-headline { font-size: clamp(2.2rem, 10vw, 3.2rem); }
   }

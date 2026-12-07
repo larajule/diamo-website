@@ -1,0 +1,874 @@
+---
+---
+
+<!-- 1. B2B / Corporate Wellness & Aggregator Modal -->
+<div class="pmodal-overlay" id="b2b-modal" role="dialog" aria-modal="true" aria-labelledby="b2b-modal-title">
+  <div class="pmodal-backdrop" data-close-pmodal="b2b-modal"></div>
+  <div class="pmodal-container">
+    <button type="button" class="pmodal-close" data-close-pmodal="b2b-modal" aria-label="Close">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+
+    <div class="pmodal-layout">
+      <div class="pmodal-sidebar pmodal-sidebar--b2b">
+        <div class="pmodal-logo">d.</div>
+        <span class="pmodal-side-badge" data-i18n="pmodal.b2b.sideBadge">B2B &amp; CORPORATE</span>
+        <p class="pmodal-side-copy" data-i18n="pmodal.b2b.sideCopy">
+          Female Health &amp; Longevity für Aggregatoren und Corporate Wellness.
+        </p>
+        <div class="pmodal-side-contact">
+          <span class="pmodal-side-label" data-i18n="pmodal.contactDirect">Direktkontakt</span>
+          <a href="mailto:hello@diamo.club">hello@diamo.club</a>
+        </div>
+      </div>
+
+      <div class="pmodal-body">
+        <span class="pmodal-kicker" data-i18n="pmodal.b2b.kicker">CORPORATE WELLNESS &amp; AGGREGATOREN</span>
+        <h2 class="pmodal-title" id="b2b-modal-title" data-i18n="pmodal.b2b.title">B2B Anfrage senden</h2>
+        <p class="pmodal-desc" data-i18n="pmodal.b2b.desc">
+          Kurz schreiben, wer ihr seid. Wir melden uns innerhalb von 24 bis 48 Stunden.
+        </p>
+
+        <div class="pmodal-chips" id="b2b-type-chips">
+          <button type="button" class="pmodal-chip active" data-b2b-type="aggregator" data-i18n="pmodal.b2b.chip1">Aggregator / Plattform</button>
+          <button type="button" class="pmodal-chip" data-b2b-type="corporate" data-i18n="pmodal.b2b.chip2">Corporate Wellness / HR</button>
+          <button type="button" class="pmodal-chip" data-b2b-type="brand" data-i18n="pmodal.b2b.chip3">Marken Kooperation</button>
+        </div>
+
+        <form class="pmodal-form" id="b2b-form">
+          <input type="hidden" id="b2b-type-input" value="aggregator" />
+          <div class="pmodal-row">
+            <input type="text" id="b2b-company" class="pmodal-input" placeholder="Unternehmen / Plattform" data-i18n-placeholder="pmodal.b2b.companyPh" required />
+            <input type="text" id="b2b-name" class="pmodal-input" placeholder="Ansprechpartner:in" data-i18n-placeholder="pmodal.b2b.namePh" required />
+          </div>
+          <div class="pmodal-row">
+            <input type="email" id="b2b-email" class="pmodal-input" placeholder="Geschäftliche E-Mail" data-i18n-placeholder="pmodal.b2b.emailPh" required />
+            <select id="b2b-size" class="pmodal-input pmodal-select">
+              <option value="" data-i18n="pmodal.b2b.sizeOpt0">Größe (optional)</option>
+              <option value="1-50">1 bis 50 Personen</option>
+              <option value="51-250">51 bis 250 Personen</option>
+              <option value="250+">250+ / Aggregator</option>
+            </select>
+          </div>
+          <textarea id="b2b-message" class="pmodal-input pmodal-textarea" rows="3" placeholder="Was habt ihr vor? (z.B. Benefit-Integration, Corporate Paket, Pilot)" data-i18n-placeholder="pmodal.b2b.msgPh" required></textarea>
+
+          <div class="pmodal-submit-row">
+            <button type="submit" class="pmodal-submit" id="b2b-submit-btn">
+              <span class="submit-text" data-i18n="pmodal.b2b.submit">Anfrage absenden</span>
+              <span class="submit-loading" style="display:none;">...</span>
+            </button>
+            <a href="mailto:hello@diamo.club?subject=B2B%20Anfrage%20an%20diamo" class="pmodal-mailto" data-i18n="pmodal.orMailto">oder direkt per Mail ↗</a>
+          </div>
+          <div id="b2b-feedback" class="pmodal-feedback"></div>
+        </form>
+
+        <div class="pmodal-success" id="b2b-success" style="display:none;">
+          <div class="pmodal-success-icon">✓</div>
+          <h3 data-i18n="pmodal.b2b.successTitle">Anfrage erhalten!</h3>
+          <p data-i18n="pmodal.b2b.successDesc">Danke für eure Nachricht. Wir melden uns kurzfristig über hello@diamo.club.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 2. Partner Studio Modal (Events & Kurse) -->
+<div class="pmodal-overlay" id="studio-modal" role="dialog" aria-modal="true" aria-labelledby="studio-modal-title">
+  <div class="pmodal-backdrop" data-close-pmodal="studio-modal"></div>
+  <div class="pmodal-container">
+    <button type="button" class="pmodal-close" data-close-pmodal="studio-modal" aria-label="Close">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+
+    <div class="pmodal-layout">
+      <div class="pmodal-sidebar pmodal-sidebar--studio">
+        <div class="pmodal-logo">d.</div>
+        <span class="pmodal-side-badge" data-i18n="pmodal.studio.sideBadge">PARTNER STUDIOS</span>
+        <p class="pmodal-side-copy" data-i18n="pmodal.studio.sideCopy">
+          Bring unsere Community in dein Studio. Mit Events oder eigenen Kursen.
+        </p>
+        <div class="pmodal-side-contact">
+          <span class="pmodal-side-label" data-i18n="pmodal.contactDirect">Direktkontakt</span>
+          <a href="mailto:hello@diamo.club">hello@diamo.club</a>
+          <span class="pmodal-side-meta" data-i18n="pmodal.studio.sideMeta">Köln · DACH · Events</span>
+        </div>
+      </div>
+
+      <div class="pmodal-body">
+        <span class="pmodal-kicker" data-i18n="pmodal.studio.kicker">FÜR STUDIOS &amp; COACHES</span>
+        <h2 class="pmodal-title" id="studio-modal-title" data-i18n="pmodal.studio.title">Studio Partnerschaft anfragen</h2>
+        <p class="pmodal-desc" data-i18n="pmodal.studio.desc">
+          Wähle aus: gemeinsames Event hosten oder eigene Kurse über diamo anbieten.
+        </p>
+
+        <div class="pmodal-chips" id="studio-mode-chips">
+          <button type="button" class="pmodal-chip active" data-studio-mode="event" data-i18n="pmodal.studio.chip1">Event gemeinsam hosten</button>
+          <button type="button" class="pmodal-chip" data-studio-mode="classes" data-i18n="pmodal.studio.chip2">Kurse &amp; Classes anbieten</button>
+          <button type="button" class="pmodal-chip" data-studio-mode="both" data-i18n="pmodal.studio.chip3">Beides</button>
+        </div>
+
+        <form class="pmodal-form" id="studio-form">
+          <input type="hidden" id="studio-mode-input" value="event" />
+          <div class="pmodal-row">
+            <input type="text" id="studio-name" class="pmodal-input" placeholder="Name des Studios" data-i18n-placeholder="pmodal.studio.studioPh" required />
+            <input type="text" id="studio-city" class="pmodal-input" placeholder="Stadt / Standort (z.B. Köln)" data-i18n-placeholder="pmodal.studio.cityPh" required />
+          </div>
+          <div class="pmodal-row">
+            <input type="text" id="studio-contact" class="pmodal-input" placeholder="Dein Name" data-i18n-placeholder="pmodal.studio.contactPh" required />
+            <input type="email" id="studio-email" class="pmodal-input" placeholder="E-Mail-Adresse" data-i18n-placeholder="pmodal.studio.emailPh" required />
+          </div>
+          <textarea id="studio-message" class="pmodal-input pmodal-textarea" rows="3" placeholder="Welche Kurse oder welches Event passt zu euch?" data-i18n-placeholder="pmodal.studio.msgPh" required></textarea>
+
+          <div class="pmodal-submit-row">
+            <button type="submit" class="pmodal-submit pmodal-submit--navy" id="studio-submit-btn">
+              <span class="submit-text" data-i18n="pmodal.studio.submit">Studio Anfrage senden</span>
+              <span class="submit-loading" style="display:none;">...</span>
+            </button>
+            <a href="mailto:hello@diamo.club?subject=Partnerstudio%20Anfrage%20an%20diamo" class="pmodal-mailto" data-i18n="pmodal.orMailto">oder direkt per Mail ↗</a>
+          </div>
+          <div id="studio-feedback" class="pmodal-feedback"></div>
+        </form>
+
+        <div class="pmodal-success" id="studio-success" style="display:none;">
+          <div class="pmodal-success-icon">✓</div>
+          <h3 data-i18n="pmodal.studio.successTitle">Studio Anfrage gesendet!</h3>
+          <p data-i18n="pmodal.studio.successDesc">Wir melden uns in Kürze bei euch.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 3. Factsheet & Process Info Modal -->
+<div class="pmodal-overlay" id="partner-info-modal" role="dialog" aria-modal="true" aria-labelledby="partner-info-title">
+  <div class="pmodal-backdrop" data-close-pmodal="partner-info-modal"></div>
+  <div class="pmodal-container pmodal-container--info">
+    <button type="button" class="pmodal-close" data-close-pmodal="partner-info-modal" aria-label="Close">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+
+    <div class="pinfo-body">
+      <div class="pinfo-tabs">
+        <button type="button" class="pinfo-tab active" data-info-tab="b2b" data-i18n="pmodal.info.tabB2B">B2B &amp; Aggregatoren</button>
+        <button type="button" class="pinfo-tab" data-info-tab="studio" data-i18n="pmodal.info.tabStudio">Partner Studios</button>
+      </div>
+
+      <!-- Tab Panel: B2B -->
+      <div class="pinfo-panel active" id="pinfo-panel-b2b">
+        <span class="pmodal-kicker" data-i18n="pmodal.info.b2bKicker">WAS WIR MITBRINGEN · B2B</span>
+        <h2 class="pmodal-title" id="partner-info-title" data-i18n="pmodal.info.b2bTitle">Warum diamo für Aggregatoren &amp; Corporate Wellness funktioniert</h2>
+
+        <div class="pinfo-grid">
+          <div class="pinfo-card">
+            <span class="pinfo-num">01</span>
+            <h4 data-i18n="pmodal.info.b2b1Title">Klare Marktlücke</h4>
+            <p data-i18n="pmodal.info.b2b1Desc">Weibliche Physiologie, Zyklus und Longevity als starkes Differenzierungsmerkmal im Portfolio.</p>
+          </div>
+          <div class="pinfo-card">
+            <span class="pinfo-num">02</span>
+            <h4 data-i18n="pmodal.info.b2b2Title">Nachhaltige Nutzung</h4>
+            <p data-i18n="pmodal.info.b2b2Desc">Training passt sich dem Energielevel an. Nutzerinnen bleiben langfristig aktiv.</p>
+          </div>
+          <div class="pinfo-card">
+            <span class="pinfo-num">03</span>
+            <h4 data-i18n="pmodal.info.b2b3Title">Digital + IRL</h4>
+            <p data-i18n="pmodal.info.b2b3Desc">App Begleitung, Walking Club und Studio Touchpoints. Schlank als Digital Benefit.</p>
+          </div>
+        </div>
+
+        <div class="pinfo-footer">
+          <button type="button" class="pmodal-submit" data-jump-b2b data-i18n="pmodal.info.b2bCta">B2B Gespräch anfragen</button>
+          <a href="mailto:hello@diamo.club" class="pmodal-mailto">hello@diamo.club</a>
+        </div>
+      </div>
+
+      <!-- Tab Panel: Studio -->
+      <div class="pinfo-panel" id="pinfo-panel-studio">
+        <span class="pmodal-kicker" data-i18n="pmodal.info.studioKicker">SO LÄUFT'S AB · PARTNER STUDIOS</span>
+        <h2 class="pmodal-title" data-i18n="pmodal.info.studioTitle">In 3 Schritten zum Event oder Kurs Listing</h2>
+
+        <div class="pinfo-grid">
+          <div class="pinfo-card">
+            <span class="pinfo-num">01</span>
+            <h4 data-i18n="pmodal.info.st1Title">Kurzes Kennenlernen</h4>
+            <p data-i18n="pmodal.info.st1Desc">Schreibt uns mit eurem Format, Standort und Wunschtermin.</p>
+          </div>
+          <div class="pinfo-card">
+            <span class="pinfo-num">02</span>
+            <h4 data-i18n="pmodal.info.st2Title">Format &amp; Co Marketing</h4>
+            <p data-i18n="pmodal.info.st2Desc">Gemeinsames Event oder direkte Integration eurer Kurse für unsere Community.</p>
+          </div>
+          <div class="pinfo-card">
+            <span class="pinfo-num">03</span>
+            <h4 data-i18n="pmodal.info.st3Title">Volle Kurse</h4>
+            <p data-i18n="pmodal.info.st3Desc">Gesundheitsbewusste Frauen direkt auf eurer Fläche ohne Streuverlust.</p>
+          </div>
+        </div>
+
+        <div class="pinfo-footer">
+          <button type="button" class="pmodal-submit pmodal-submit--navy" data-jump-studio="event" data-i18n="pmodal.info.studioCtaEvent">Event anfragen</button>
+          <button type="button" class="pmodal-chip" data-jump-studio="classes" data-i18n="pmodal.info.studioCtaClasses">Kurse anbieten</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .pmodal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 10050;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-md, 1.5rem);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s var(--ease-out);
+  }
+
+  .pmodal-overlay.open {
+    opacity: 1;
+    pointer-events: all;
+  }
+
+  .pmodal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(10, 14, 26, 0.55);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+
+  .pmodal-container {
+    position: relative;
+    background: #fff;
+    border-radius: 24px;
+    max-width: 780px;
+    width: 100%;
+    max-height: 92vh;
+    overflow-y: auto;
+    box-shadow: 0 32px 80px rgba(0, 20, 60, 0.28);
+    transform: translateY(18px) scale(0.98);
+    transition: transform 0.35s var(--ease-out);
+  }
+
+  .pmodal-overlay.open .pmodal-container {
+    transform: translateY(0) scale(1);
+  }
+
+  .pmodal-container--info {
+    max-width: 720px;
+  }
+
+  .pmodal-close {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    z-index: 5;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid rgba(12, 42, 110, 0.12);
+    background: rgba(255, 255, 255, 0.92);
+    color: var(--navy, #0C2A6E);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .pmodal-close:hover {
+    background: var(--navy, #0C2A6E);
+    color: #fff;
+  }
+
+  .pmodal-layout {
+    display: grid;
+    grid-template-columns: 230px 1fr;
+  }
+
+  .pmodal-sidebar {
+    padding: 2.25rem 1.75rem;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+
+  .pmodal-sidebar--b2b {
+    background: linear-gradient(160deg, #0C2A6E 0%, #101828 100%);
+  }
+
+  .pmodal-sidebar--studio {
+    background: linear-gradient(160deg, #1535A8 0%, #0C2A6E 100%);
+  }
+
+  .pmodal-logo {
+    font-family: var(--font-serif);
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1;
+    color: #fff;
+  }
+
+  .pmodal-side-badge {
+    display: inline-block;
+    align-self: flex-start;
+    font-family: var(--font-sans);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    padding: 0.35rem 0.7rem;
+    border-radius: 999px;
+    background: rgba(44, 122, 255, 0.28);
+    border: 1px solid rgba(200, 222, 245, 0.35);
+    color: #C8DEF5;
+  }
+
+  .pmodal-side-copy {
+    font-family: var(--font-sans);
+    font-size: 0.86rem;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.78);
+  }
+
+  .pmodal-side-contact {
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .pmodal-side-label {
+    font-size: 0.66rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: rgba(255, 255, 255, 0.5);
+  }
+
+  .pmodal-side-contact a {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #fff;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .pmodal-side-meta {
+    font-size: 0.76rem;
+    color: rgba(255, 255, 255, 0.6);
+  }
+
+  .pmodal-body {
+    padding: 2.25rem 2.25rem 2rem;
+  }
+
+  .pmodal-kicker {
+    display: inline-block;
+    font-family: var(--font-sans);
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--electric-blue, #2C7AFF);
+    margin-bottom: 0.4rem;
+  }
+
+  .pmodal-title {
+    font-family: var(--font-serif);
+    font-size: 1.85rem;
+    font-weight: 700;
+    color: var(--navy, #0C2A6E);
+    line-height: 1.15;
+    margin-bottom: 0.5rem;
+  }
+
+  .pmodal-desc {
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    line-height: 1.55;
+    color: rgba(12, 42, 110, 0.65);
+    margin-bottom: 1.25rem;
+  }
+
+  .pmodal-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .pmodal-chip {
+    font-family: var(--font-sans);
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.45rem 0.9rem;
+    border-radius: 999px;
+    border: 1px solid rgba(12, 42, 110, 0.16);
+    background: var(--ivory, #FCFBF7);
+    color: var(--navy, #0C2A6E);
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .pmodal-chip:hover {
+    border-color: var(--electric-blue, #2C7AFF);
+  }
+
+  .pmodal-chip.active {
+    background: var(--navy, #0C2A6E);
+    border-color: var(--navy, #0C2A6E);
+    color: #fff;
+  }
+
+  .pmodal-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .pmodal-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+  }
+
+  .pmodal-input {
+    width: 100%;
+    font-family: var(--font-sans);
+    font-size: 0.88rem;
+    padding: 0.78rem 1rem;
+    border-radius: 12px;
+    border: 1px solid rgba(12, 42, 110, 0.16);
+    background: #F9FAFC;
+    color: var(--navy, #0C2A6E);
+    transition: border-color 0.2s ease, background 0.2s ease;
+  }
+
+  .pmodal-input:focus {
+    outline: none;
+    border-color: var(--electric-blue, #2C7AFF);
+    background: #fff;
+  }
+
+  .pmodal-textarea {
+    resize: vertical;
+    min-height: 84px;
+  }
+
+  .pmodal-submit-row {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 0.35rem;
+  }
+
+  .pmodal-submit {
+    font-family: var(--font-sans);
+    font-size: 0.88rem;
+    font-weight: 600;
+    padding: 0.85rem 1.5rem;
+    border-radius: 999px;
+    border: none;
+    background: var(--electric-blue, #2C7AFF);
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .pmodal-submit:hover {
+    background: #4088ff;
+    transform: translateY(-1px);
+  }
+
+  .pmodal-submit--navy {
+    background: var(--navy, #0C2A6E);
+  }
+
+  .pmodal-submit--navy:hover {
+    background: var(--navy-light, #1A44C0);
+  }
+
+  .pmodal-mailto {
+    font-family: var(--font-sans);
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: rgba(12, 42, 110, 0.68);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .pmodal-mailto:hover {
+    color: var(--electric-blue, #2C7AFF);
+  }
+
+  .pmodal-feedback {
+    font-size: 0.82rem;
+    min-height: 1.1rem;
+    color: #b91c1c;
+  }
+
+  .pmodal-success {
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+
+  .pmodal-success-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: #10B981;
+    color: #fff;
+    font-size: 1.5rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+  }
+
+  .pmodal-success h3 {
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+    color: var(--navy, #0C2A6E);
+    margin-bottom: 0.4rem;
+  }
+
+  .pmodal-success p {
+    font-size: 0.9rem;
+    color: rgba(12, 42, 110, 0.68);
+  }
+
+  /* Info Modal */
+  .pinfo-body {
+    padding: 2.25rem;
+  }
+
+  .pinfo-tabs {
+    display: inline-flex;
+    background: var(--ivory, #FCFBF7);
+    border: 1px solid rgba(12, 42, 110, 0.12);
+    border-radius: 999px;
+    padding: 4px;
+    margin-bottom: 1.5rem;
+  }
+
+  .pinfo-tab {
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.5rem 1.1rem;
+    border-radius: 999px;
+    border: none;
+    background: transparent;
+    color: rgba(12, 42, 110, 0.65);
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .pinfo-tab.active {
+    background: var(--navy, #0C2A6E);
+    color: #fff;
+  }
+
+  .pinfo-panel {
+    display: none;
+  }
+
+  .pinfo-panel.active {
+    display: block;
+  }
+
+  .pinfo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin: 1.5rem 0;
+  }
+
+  .pinfo-card {
+    background: var(--ivory, #FCFBF7);
+    border: 1px solid rgba(12, 42, 110, 0.08);
+    border-radius: 16px;
+    padding: 1.2rem;
+  }
+
+  .pinfo-num {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--electric-blue, #2C7AFF);
+    margin-bottom: 0.5rem;
+  }
+
+  .pinfo-card h4 {
+    font-family: var(--font-sans);
+    font-size: 0.94rem;
+    font-weight: 700;
+    color: var(--navy, #0C2A6E);
+    margin-bottom: 0.35rem;
+  }
+
+  .pinfo-card p {
+    font-family: var(--font-sans);
+    font-size: 0.82rem;
+    line-height: 1.55;
+    color: rgba(12, 42, 110, 0.68);
+  }
+
+  .pinfo-footer {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding-top: 0.75rem;
+    border-top: 1px solid rgba(12, 42, 110, 0.08);
+  }
+
+  @media (max-width: 720px) {
+    .pmodal-layout {
+      grid-template-columns: 1fr;
+    }
+
+    .pmodal-row {
+      grid-template-columns: 1fr;
+    }
+
+    .pinfo-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .pmodal-body,
+    .pinfo-body {
+      padding: 1.5rem;
+    }
+  }
+</style>
+
+<script>
+  import { db } from '../scripts/firebase.js';
+  import { collection, addDoc, serverTimestamp } from 'firebase/firestore';
+
+  function openPModal(id: string) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closePModal(id: string) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  // Close buttons & backdrops
+  document.querySelectorAll('[data-close-pmodal]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const target = btn.getAttribute('data-close-pmodal');
+      if (target) closePModal(target);
+    });
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      ['b2b-modal', 'studio-modal', 'partner-info-modal'].forEach(closePModal);
+    }
+  });
+
+  // B2B chips
+  const b2bTypeInput = document.getElementById('b2b-type-input') as HTMLInputElement | null;
+  function setB2BType(type: string) {
+    if (b2bTypeInput) b2bTypeInput.value = type;
+    document.querySelectorAll('#b2b-type-chips .pmodal-chip').forEach((chip) => {
+      chip.classList.toggle('active', chip.getAttribute('data-b2b-type') === type);
+    });
+  }
+
+  document.querySelectorAll('#b2b-type-chips .pmodal-chip').forEach((chip) => {
+    chip.addEventListener('click', () => {
+      const t = chip.getAttribute('data-b2b-type') || 'aggregator';
+      setB2BType(t);
+    });
+  });
+
+  document.querySelectorAll('[data-open-b2b]').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      const t = btn.getAttribute('data-open-b2b') || 'aggregator';
+      setB2BType(t);
+      openPModal('b2b-modal');
+    });
+  });
+
+  // Studio chips
+  const studioModeInput = document.getElementById('studio-mode-input') as HTMLInputElement | null;
+  function setStudioMode(mode: string) {
+    if (studioModeInput) studioModeInput.value = mode;
+    document.querySelectorAll('#studio-mode-chips .pmodal-chip').forEach((chip) => {
+      chip.classList.toggle('active', chip.getAttribute('data-studio-mode') === mode);
+    });
+  }
+
+  document.querySelectorAll('#studio-mode-chips .pmodal-chip').forEach((chip) => {
+    chip.addEventListener('click', () => {
+      const m = chip.getAttribute('data-studio-mode') || 'event';
+      setStudioMode(m);
+    });
+  });
+
+  document.querySelectorAll('[data-open-studio]').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      const m = btn.getAttribute('data-open-studio') || 'event';
+      setStudioMode(m);
+      openPModal('studio-modal');
+    });
+  });
+
+  // Info modal tabs
+  function setInfoTab(tab: string) {
+    document.querySelectorAll('.pinfo-tab').forEach((t) => {
+      t.classList.toggle('active', t.getAttribute('data-info-tab') === tab);
+    });
+    document.getElementById('pinfo-panel-b2b')?.classList.toggle('active', tab === 'b2b');
+    document.getElementById('pinfo-panel-studio')?.classList.toggle('active', tab === 'studio');
+  }
+
+  document.querySelectorAll('.pinfo-tab').forEach((tabBtn) => {
+    tabBtn.addEventListener('click', () => {
+      setInfoTab(tabBtn.getAttribute('data-info-tab') || 'b2b');
+    });
+  });
+
+  document.querySelectorAll('[data-open-partner-info]').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      const tab = btn.getAttribute('data-open-partner-info') || 'b2b';
+      setInfoTab(tab);
+      openPModal('partner-info-modal');
+    });
+  });
+
+  // Jump from info modal to inquiry modals
+  document.querySelectorAll('[data-jump-b2b]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      closePModal('partner-info-modal');
+      setB2BType('aggregator');
+      openPModal('b2b-modal');
+    });
+  });
+
+  document.querySelectorAll('[data-jump-studio]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const m = btn.getAttribute('data-jump-studio') || 'event';
+      closePModal('partner-info-modal');
+      setStudioMode(m);
+      openPModal('studio-modal');
+    });
+  });
+
+  // Shared submit helper with Firestore + mailto fallback
+  async function submitPartnerInquiry(opts: {
+    form: HTMLFormElement;
+    successEl: HTMLElement | null;
+    feedbackEl: HTMLElement | null;
+    btn: HTMLElement | null;
+    name: string;
+    email: string;
+    message: string;
+    source: string;
+    mailSubject: string;
+  }) {
+    const submitText = opts.btn?.querySelector('.submit-text') as HTMLElement | null;
+    const submitLoading = opts.btn?.querySelector('.submit-loading') as HTMLElement | null;
+    if (submitText) submitText.style.display = 'none';
+    if (submitLoading) submitLoading.style.display = 'inline';
+    if (opts.feedbackEl) opts.feedbackEl.textContent = '';
+
+    try {
+      const lang = document.documentElement.lang === 'de' ? 'de' : 'en';
+      await addDoc(collection(db, 'applications'), {
+        name: opts.name.slice(0, 100),
+        email: opts.email,
+        message: opts.message.slice(0, 5000),
+        source: opts.source,
+        language: lang,
+        createdAt: serverTimestamp(),
+      });
+      opts.form.style.display = 'none';
+      if (opts.successEl) opts.successEl.style.display = 'block';
+    } catch (_) {
+      // Fallback to mailto so inquiries are never blocked if Firestore rules aren't deployed yet
+      const mailto = `mailto:hello@diamo.club?subject=${encodeURIComponent(opts.mailSubject)}&body=${encodeURIComponent(opts.message + '\n\nKontakt: ' + opts.name + ' (' + opts.email + ')')}`;
+      window.location.href = mailto;
+      opts.form.style.display = 'none';
+      if (opts.successEl) opts.successEl.style.display = 'block';
+    } finally {
+      if (submitText) submitText.style.display = '';
+      if (submitLoading) submitLoading.style.display = 'none';
+    }
+  }
+
+  // B2B form submit
+  const b2bForm = document.getElementById('b2b-form') as HTMLFormElement | null;
+  b2bForm?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const company = (document.getElementById('b2b-company') as HTMLInputElement)?.value.trim();
+    const name = (document.getElementById('b2b-name') as HTMLInputElement)?.value.trim();
+    const email = (document.getElementById('b2b-email') as HTMLInputElement)?.value.trim();
+    const size = (document.getElementById('b2b-size') as HTMLSelectElement)?.value;
+    const msg = (document.getElementById('b2b-message') as HTMLTextAreaElement)?.value.trim();
+    const b2bType = b2bTypeInput?.value || 'aggregator';
+
+    await submitPartnerInquiry({
+      form: b2bForm,
+      successEl: document.getElementById('b2b-success'),
+      feedbackEl: document.getElementById('b2b-feedback'),
+      btn: document.getElementById('b2b-submit-btn'),
+      name: `${name} (${company})`,
+      email,
+      message: `[B2B: ${b2bType}${size ? ' | Größe: ' + size : ''}]\nFirma: ${company}\n\n${msg}`,
+      source: 'b2b-inquiry',
+      mailSubject: `B2B Anfrage (${b2bType}): ${company}`,
+    });
+  });
+
+  // Studio form submit
+  const studioForm = document.getElementById('studio-form') as HTMLFormElement | null;
+  studioForm?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const studioName = (document.getElementById('studio-name') as HTMLInputElement)?.value.trim();
+    const city = (document.getElementById('studio-city') as HTMLInputElement)?.value.trim();
+    const contact = (document.getElementById('studio-contact') as HTMLInputElement)?.value.trim();
+    const email = (document.getElementById('studio-email') as HTMLInputElement)?.value.trim();
+    const msg = (document.getElementById('studio-message') as HTMLTextAreaElement)?.value.trim();
+    const mode = studioModeInput?.value || 'event';
+
+    await submitPartnerInquiry({
+      form: studioForm,
+      successEl: document.getElementById('studio-success'),
+      feedbackEl: document.getElementById('studio-feedback'),
+      btn: document.getElementById('studio-submit-btn'),
+      name: `${contact} (${studioName})`,
+      email,
+      message: `[Partner Studio: ${mode}]\nStudio: ${studioName}\nStadt: ${city}\n\n${msg}`,
+      source: 'partner-studio',
+      mailSubject: `Partner Studio Anfrage (${mode}): ${studioName} (${city})`,
+    });
+  });
+</script>
+

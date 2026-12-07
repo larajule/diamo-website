@@ -6,7 +6,7 @@
     <div class="footer-top">
       <div class="footer-brand">
         <span class="footer-logo">d.</span>
-        <p class="footer-tagline" data-i18n="coming.footer.tagline">Eine neue Ära der<br/>Frauengesundheit · Coming Soon</p>
+        <p class="footer-tagline" data-i18n="footer.tagline">Eine neue Ära der<br/>Frauengesundheit</p>
         <div class="footer-socials">
           <a href="https://www.instagram.com/diamo_club/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram" id="footer-instagram-btn">
             <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" width="20" height="20">
@@ -17,35 +17,44 @@
           </a>
         </div>
       </div>
-
+      
       <div class="footer-links">
         <div class="footer-column">
           <h4 data-i18n="footer.nav">diamo</h4>
-          <a href="/#vision" data-i18n="coming.nav.vision">was diamo vorhat</a>
-          <a href="/#coming-soon" data-i18n="coming.nav.soon">coming soon</a>
-          <a href="/#club" data-i18n="coming.nav.club">walking club</a>
+          <a href="/#why" data-i18n="nav.why">the why</a>
+          <a href="/#app" data-i18n="nav.features">the app</a>
+          <a href="/#knowledge" data-i18n="nav.knowledge">know your body</a>
+          <a href="/#club" data-i18n="nav.club">the club</a>
+          <a href="/#faq" data-i18n="nav.faq">faq</a>
+        </div>
+        
+        <div class="footer-column">
+          <h4 data-i18n="footer.blog">articles</h4>
+          <a href="/krafttraining/" data-i18n="footer.blog.article1">muscle is more than a look.</a>
+          <a href="/dein-zyklus-ist-kein-trainingsplan/" data-i18n="footer.blog.article2">your cycle isn't your training schedule.</a>
+          <a href="/blog/wearables-und-zyklus/" data-i18n="footer.blog.article3">your watch isn't your boss.</a>
         </div>
 
         <div class="footer-column">
-          <h4 data-i18n="footer.contact">kontakt</h4>
+          <h4 data-i18n="footer.contact">contact</h4>
           <a href="mailto:hello@diamo.club">hello@diamo.club</a>
-          <a href="https://www.instagram.com/diamo_club/" target="_blank" rel="noopener noreferrer">@diamo_club</a>
-          <a href="https://chat.whatsapp.com/HJWNFDztOniLsqaQhUKAwU" target="_blank" rel="noopener noreferrer" data-i18n="coming.footer.whatsapp">Walking Club (WhatsApp)</a>
-          <button type="button" class="footer-cta-link" data-open-waitlist data-i18n="coming.footer.waitlist">Auf die Warteliste</button>
+          <a href="/#partners" data-i18n="footer.b2b">B2B &amp; Corporate Wellness</a>
+          <a href="/#partners" data-i18n="footer.studios">Partner Studios</a>
+          <button class="footer-cta-link" data-open-waitlist data-i18n="nav.cta">get early access</button>
         </div>
       </div>
     </div>
-
+    
     <div class="footer-geo-definition">
-      <p data-i18n="footer.geo">diamo ist eine Female Health &amp; Longevity Plattform, die personalisierte Bewegung, Körperwissen und echte Community für Frauen verbindet.</p>
+      <p data-i18n="footer.geo">diamo ist ein geplantes Projekt für zyklusbasierte Bewegung und Regeneration (aktuell in Entwicklung, noch nicht verfügbar).</p>
     </div>
 
     <div class="footer-disclaimer">
-      <p data-i18n="footer.disclaimer">diamo ist kein Medizinprodukt und kein medizinischer Dienst. Die Inhalte bieten keine medizinische Beratung, Diagnose oder Behandlung. Konsultiere bei gesundheitlichen Fragen immer eine qualifizierte medizinische Fachkraft.</p>
+      <p data-i18n="footer.disclaimer">diamo ist kein Medizinprodukt und kein medizinischer Dienst. Die App bietet keine medizinische Beratung, Diagnose oder Behandlung. Konsultiere immer eine qualifizierte medizinische Fachkraft, bevor du ein Fitnessprogramm beginnst, insbesondere bei Schwangerschaft oder bestehenden Erkrankungen. Die Nutzung erfolgt auf eigenes Risiko. diamo übernimmt keine Haftung für gesundheitliche Auswirkungen.</p>
     </div>
 
     <div class="footer-bottom">
-      <p class="footer-legal" data-i18n="footer.legal">© 2026 diamo. Alle Rechte vorbehalten.</p>
+      <p class="footer-legal" data-i18n="footer.legal">© 2026 diamo · Projekt in Entwicklung.</p>
       <div class="footer-bottom-links">
         <a href="/datenschutz" data-i18n="footer.privacy">Datenschutz</a>
         <a href="/agb" data-i18n="footer.terms">AGB</a>
@@ -65,7 +74,7 @@
 
   .footer-top {
     display: grid;
-    grid-template-columns: 1fr 1.5fr;
+    grid-template-columns: 1fr 2fr;
     gap: var(--space-2xl);
     padding-bottom: var(--space-xl);
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
@@ -113,10 +122,31 @@
     transform: translateY(-2px);
   }
 
+  .social-btn:active {
+    transform: translateY(0);
+  }
+
   .footer-links {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: var(--space-lg);
+  }
+
+  .footer-cta-link {
+    display: block;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.6);
+    padding: 0.3rem 0;
+    transition: color var(--transition-fast);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: var(--font-sans);
+    text-align: left;
+  }
+
+  .footer-cta-link:hover {
+    color: var(--white);
   }
 
   .footer-column h4 {
@@ -137,23 +167,6 @@
   }
 
   .footer-column a:hover {
-    color: var(--white);
-  }
-
-  .footer-cta-link {
-    display: block;
-    font-size: 0.9rem;
-    color: rgba(255, 255, 255, 0.6);
-    padding: 0.3rem 0;
-    transition: color var(--transition-fast);
-    background: none;
-    border: none;
-    cursor: pointer;
-    font-family: var(--font-sans);
-    text-align: left;
-  }
-
-  .footer-cta-link:hover {
     color: var(--white);
   }
 
@@ -231,6 +244,11 @@
       flex-wrap: wrap;
       justify-content: center;
       gap: var(--space-sm);
+    }
+
+    .footer-disclaimer p {
+      overflow-wrap: break-word;
+      word-break: break-word;
     }
   }
 </style>

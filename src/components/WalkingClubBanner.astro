@@ -1,0 +1,212 @@
+---
+const photos = [
+  { src: '/images/walking-club/wc-1.jpg', alt: 'diamo Walking Club Köln' },
+  { src: '/images/walking-club/wc-2.jpg', alt: 'diamo Walking Club Community' },
+  { src: '/images/walking-club/wc-3.jpg', alt: 'diamo Walking Club Park Walk' },
+  { src: '/images/walking-club/wc-4.jpg', alt: 'diamo Walking Club Girls' },
+  { src: '/images/walking-club/wc-5.jpg', alt: 'diamo Walking Club Details' },
+  { src: '/images/walking-club/wc-6.jpg', alt: 'diamo Walking Club Smiles' },
+];
+const groupPhotos = [...photos, ...photos];
+---
+<section class="wc-banner" aria-label="diamo Walking Club">
+  <div class="wc-banner-head">
+    <span class="wc-banner-eyebrow" data-i18n="wcbanner.eyebrow">diamo WALKING CLUB · IRL</span>
+  </div>
+
+  <div class="wc-marquee-wrap">
+    <div class="wc-marquee-track">
+      <div class="wc-marquee-group">
+        {groupPhotos.map((photo) => (
+          <a href="/#club" class="wc-thumb" aria-label={photo.alt}>
+            <img src={photo.src} alt={photo.alt} loading="lazy" />
+          </a>
+        ))}
+      </div>
+      <div class="wc-marquee-group" aria-hidden="true">
+        {groupPhotos.map((photo) => (
+          <a href="/#club" class="wc-thumb" tabindex="-1">
+            <img src={photo.src} alt="" loading="lazy" />
+          </a>
+        ))}
+      </div>
+    </div>
+  </div>
+
+  <div class="wc-banner-actions">
+    <a
+      href="https://chat.whatsapp.com/HJWNFDztOniLsqaQhUKAwU"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="wc-banner-whatsapp"
+      data-i18n="wcbanner.whatsapp"
+    >
+      MAKE A MOVE · WhatsApp Community joinen →
+    </a>
+    <a href="/#club" class="wc-banner-club-link" data-i18n="wcbanner.club">
+      Zum diamo Club ↓
+    </a>
+  </div>
+</section>
+
+<style>
+  .wc-banner {
+    background: var(--ivory, #FCFBF7);
+    padding: 3rem 0 3.25rem;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .wc-banner-head {
+    max-width: 900px;
+    margin: 0 auto 1.75rem;
+    padding: 0 1.5rem;
+    text-align: center;
+  }
+
+  .wc-banner-eyebrow {
+    display: inline-block;
+    font-family: var(--font-sans);
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--electric-blue, #2C7AFF);
+    margin-bottom: 0.55rem;
+  }
+
+  .wc-banner-slogan {
+    font-family: var(--font-serif);
+    font-size: clamp(1.8rem, 4vw, 2.95rem);
+    font-weight: 700;
+    color: var(--navy, #0C2A6E);
+    letter-spacing: -0.025em;
+    line-height: 1.06;
+    margin: 0;
+  }
+
+  .wc-banner-slogan em {
+    font-style: italic;
+    color: var(--electric-blue, #2C7AFF);
+  }
+
+  .wc-marquee-wrap {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    mask-image: linear-gradient(to right, transparent 0%, black 7%, black 93%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 7%, black 93%, transparent 100%);
+  }
+
+  .wc-marquee-track {
+    display: flex;
+    width: max-content;
+    animation: wc-endless 42s linear infinite;
+    will-change: transform;
+  }
+
+  .wc-marquee-wrap:hover .wc-marquee-track {
+    animation-play-state: paused;
+  }
+
+  .wc-marquee-group {
+    display: flex;
+    gap: 0.9rem;
+    padding-right: 0.9rem;
+    flex-shrink: 0;
+  }
+
+  .wc-thumb {
+    width: 144px;
+    height: 182px;
+    border-radius: 14px;
+    overflow: hidden;
+    flex-shrink: 0;
+    box-shadow: 0 10px 24px rgba(12, 42, 110, 0.1);
+    border: 1px solid rgba(12, 42, 110, 0.08);
+    transition: transform 0.3s var(--ease-out);
+  }
+
+  .wc-thumb:hover {
+    transform: translateY(-4px) scale(1.03);
+  }
+
+  .wc-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 22%;
+    display: block;
+  }
+
+  @keyframes wc-endless {
+    0% {
+      transform: translate3d(0, 0, 0);
+    }
+    100% {
+      transform: translate3d(-50%, 0, 0);
+    }
+  }
+
+  .wc-banner-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+    margin-top: 1.75rem;
+    padding: 0 1.5rem;
+  }
+
+  .wc-banner-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-family: var(--font-sans);
+    font-size: 0.84rem;
+    font-weight: 600;
+    padding: 0.72rem 1.35rem;
+    border-radius: 999px;
+    background: var(--navy, #0C2A6E);
+    color: #fff;
+    transition: all 0.2s ease;
+  }
+
+  .wc-banner-whatsapp:hover {
+    background: var(--electric-blue, #2C7AFF);
+    transform: translateY(-1px);
+  }
+
+  .wc-banner-club-link {
+    font-family: var(--font-sans);
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--navy, #0C2A6E);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    opacity: 0.78;
+    transition: opacity 0.2s ease;
+  }
+
+  .wc-banner-club-link:hover {
+    opacity: 1;
+  }
+
+  @media (max-width: 640px) {
+    .wc-banner {
+      padding: 2.5rem 0 2.75rem;
+    }
+
+    .wc-thumb {
+      width: 116px;
+      height: 148px;
+      border-radius: 12px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .wc-marquee-track {
+      animation: none;
+    }
+  }
+</style>
