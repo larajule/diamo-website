@@ -16,8 +16,9 @@ const stripPhotos = [
   <div class="rd-wrap rd-hero-inner">
     <span class="rd-eyebrow" data-i18n="rd.hero.eyebrow">FEMALE MOVEMENT &amp; SOCIAL CLUB</span>
     <h1 class="rd-hero-title" data-i18n="rd.hero.title">Move your way, girl. <em>Together.</em></h1>
-    <p class="rd-hero-sub" data-i18n="rd.hero.sub">
-      Bewegung, die auf deinen Körper hört.<br/>Freundinnen, die mit dir losziehen.
+    <p class="rd-hero-sub">
+      <span class="rd-hero-line" data-i18n="rd.hero.sub1">Bewegung, die auf deinen Körper hört.</span>
+      <span class="rd-hero-line" data-i18n="rd.hero.sub2">Freundinnen, die mit dir losziehen.</span>
     </p>
     <div class="rd-hero-actions">
       <button type="button" class="rd-btn rd-btn--white" data-open-beta data-i18n="rd.hero.cta">
@@ -293,6 +294,10 @@ const stripPhotos = [
     color: rgba(255, 255, 255, 0.84);
     max-width: 780px;
     margin: 0 0 2.25rem;
+  }
+
+  .rd-hero-line {
+    display: block;
   }
 
   .rd-hero-actions {
