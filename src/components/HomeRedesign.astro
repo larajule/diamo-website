@@ -67,9 +67,9 @@ const stripPhotos = [
   <div class="rd-app-overlay">
     <div class="rd-app-overlay-inner">
       <img src="/images/diamo-app-icon.jpg" alt="diamo App Icon" class="rd-app-overlay-icon" />
-      <span class="rd-kicker" data-i18n="rd.app.overlayTag">COMING SOON</span>
+      <span class="rd-app-overlay-tag" data-i18n="rd.app.overlayTag">COMING SOON</span>
       <h2 class="rd-app-overlay-title" data-i18n="rd.app.overlayTitle">Still building for you.</h2>
-      <button type="button" class="rd-btn rd-btn--navy" data-open-beta data-i18n="rd.app.overlayCta">
+      <button type="button" class="rd-btn rd-btn--white" data-open-beta data-i18n="rd.app.overlayCta">
         Sign up for waitlist
       </button>
     </div>
@@ -568,10 +568,10 @@ const stripPhotos = [
     justify-content: center;
     padding: 2rem;
     background: linear-gradient(
-      155deg,
-      rgba(225, 239, 255, 0.56) 0%,
-      rgba(195, 222, 255, 0.62) 50%,
-      rgba(218, 233, 255, 0.66) 100%
+      145deg,
+      rgba(44, 122, 255, 0.56) 0%,
+      rgba(16, 62, 184, 0.66) 52%,
+      rgba(94, 158, 255, 0.58) 100%
     );
     backdrop-filter: blur(4px);
     -webkit-backdrop-filter: blur(4px);
@@ -591,17 +591,29 @@ const stripPhotos = [
     border-radius: 20px;
     object-fit: cover;
     margin-bottom: 1.25rem;
-    box-shadow: 0 16px 36px rgba(12, 42, 110, 0.24);
+    box-shadow: 0 16px 36px rgba(7, 25, 71, 0.34);
+  }
+
+  .rd-app-overlay-tag {
+    display: inline-block;
+    font-family: var(--font-sans);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #E3EEFF;
+    margin-bottom: 0.75rem;
   }
 
   .rd-app-overlay-title {
     font-family: var(--font-serif);
     font-size: clamp(2.8rem, 6.5vw, 5.2rem);
     font-weight: 700;
-    color: #0C2A6E;
+    color: #fff;
     line-height: 1.02;
     letter-spacing: -0.025em;
     margin: 0 0 2rem;
+    text-shadow: 0 8px 28px rgba(7, 25, 71, 0.25);
   }
 
   .rd-app-head {
