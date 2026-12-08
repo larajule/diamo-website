@@ -15,9 +15,9 @@ const stripPhotos = [
   <div class="rd-hero-glow rd-hero-glow--lilac" aria-hidden="true"></div>
   <div class="rd-wrap rd-hero-inner">
     <span class="rd-eyebrow" data-i18n="rd.hero.eyebrow">FEMALE MOVEMENT &amp; SOCIAL CLUB</span>
-    <h1 class="rd-hero-title" data-i18n="rd.hero.title">Move like you, girl.</h1>
+    <h1 class="rd-hero-title" data-i18n="rd.hero.title">Move your way, girl. <em>Together.</em></h1>
     <p class="rd-hero-sub" data-i18n="rd.hero.sub">
-      Bewegung, die auf deinen Körper hört. Freundinnen, die mit dir losziehen.
+      Bewegung, die auf deinen Körper hört.<br/>Freundinnen, die mit dir losziehen.
     </p>
     <div class="rd-hero-actions">
       <button type="button" class="rd-btn rd-btn--white" data-open-beta data-i18n="rd.hero.cta">
@@ -27,6 +27,16 @@ const stripPhotos = [
     </div>
   </div>
 </section>
+
+<!-- Running ticker directly under the Hero -->
+<div class="rd-hero-ticker" aria-hidden="true">
+  <div class="rd-hero-ticker-track">
+    <span class="rd-hero-ticker-text" data-i18n="ticker.text">HOT GIRLS GET OLDER. ✦ LIVE LONG. CAUSE TROUBLE. ✦ MAKE A MOVE. ✦ JOIN US OR MISS US.</span>
+    <span class="rd-hero-ticker-text" data-i18n="ticker.text">HOT GIRLS GET OLDER. ✦ LIVE LONG. CAUSE TROUBLE. ✦ MAKE A MOVE. ✦ JOIN US OR MISS US.</span>
+    <span class="rd-hero-ticker-text" data-i18n="ticker.text">HOT GIRLS GET OLDER. ✦ LIVE LONG. CAUSE TROUBLE. ✦ MAKE A MOVE. ✦ JOIN US OR MISS US.</span>
+    <span class="rd-hero-ticker-text" data-i18n="ticker.text">HOT GIRLS GET OLDER. ✦ LIVE LONG. CAUSE TROUBLE. ✦ MAKE A MOVE. ✦ JOIN US OR MISS US.</span>
+  </div>
+</div>
 
 <!-- 2. PERSONAL FOUNDER LETTER (THE WHY) -->
 <section class="rd-letter" id="why">
@@ -51,9 +61,19 @@ const stripPhotos = [
   </div>
 </section>
 
-<!-- 4-8. INTERACTIVE APP SHOWCASE -->
+<!-- 4-8. INTERACTIVE APP SHOWCASE (with translucent light-blue Coming Soon overlay) -->
 <section class="rd-app-stage" id="app">
-  <div class="rd-wrap">
+  <div class="rd-app-overlay">
+    <div class="rd-app-overlay-inner">
+      <img src="/images/diamo-app-icon.jpg" alt="diamo App Icon" class="rd-app-overlay-icon" />
+      <span class="rd-kicker" data-i18n="rd.app.overlayTag">COMING SOON</span>
+      <h2 class="rd-app-overlay-title" data-i18n="rd.app.overlayTitle">Still building for you.</h2>
+      <button type="button" class="rd-btn rd-btn--navy" data-open-beta data-i18n="rd.app.overlayCta">
+        Sign up for waitlist
+      </button>
+    </div>
+  </div>
+  <div class="rd-wrap rd-app-bg-content" aria-hidden="true">
     <div class="rd-app-head">
       <span class="rd-kicker" data-i18n="rd.intro.kicker">the app</span>
       <h2 class="rd-h2-lg" data-i18n="rd.intro.title">Built for longevity &amp; connection.</h2>
@@ -223,7 +243,7 @@ const stripPhotos = [
     position: relative;
     overflow: hidden;
     background: linear-gradient(150deg, #071947 0%, #0C2A6E 48%, #1C4ED8 100%);
-    padding: 5.5rem 0 5rem;
+    padding: 6.25rem 0 5.75rem;
     color: #fff;
   }
 
@@ -253,7 +273,7 @@ const stripPhotos = [
   .rd-hero-inner {
     position: relative;
     z-index: 1;
-    max-width: 780px;
+    max-width: 840px;
   }
 
   .rd-hero-title {
@@ -268,10 +288,10 @@ const stripPhotos = [
 
   .rd-hero-sub {
     font-family: var(--font-sans);
-    font-size: clamp(1.05rem, 2vw, 1.25rem);
+    font-size: clamp(1.02rem, 1.8vw, 1.2rem);
     line-height: 1.55;
     color: rgba(255, 255, 255, 0.84);
-    max-width: 540px;
+    max-width: 780px;
     margin: 0 0 2.25rem;
   }
 
@@ -483,12 +503,100 @@ const stripPhotos = [
     transform: translateY(-1px);
   }
 
+  .rd-hero-title em {
+    font-style: italic;
+    color: #C8DEF5;
+  }
+
+  .rd-hero-ticker {
+    background: var(--electric-blue, #2C7AFF);
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 0.6rem 0;
+  }
+
+  .rd-hero-ticker-track {
+    display: inline-flex;
+    animation: rd-hero-ticker-scroll 30s linear infinite;
+    will-change: transform;
+  }
+
+  .rd-hero-ticker-text {
+    font-family: var(--font-sans, 'Inter', sans-serif);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    color: #fff;
+    text-transform: uppercase;
+    padding-right: 4rem;
+    white-space: nowrap;
+  }
+
+  @keyframes rd-hero-ticker-scroll {
+    0% { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(-50%, 0, 0); }
+  }
+
   /* 4-8. Interactive App Stage */
   .rd-app-stage {
+    position: relative;
+    overflow: hidden;
     background: linear-gradient(180deg, #E8F1FF 0%, #F2F6FF 55%, #EAE6F8 100%);
     padding: 5.5rem 0 6rem;
     border-top: 1px solid rgba(44, 122, 255, 0.1);
     border-bottom: 1px solid rgba(44, 122, 255, 0.1);
+  }
+
+  .rd-app-bg-content {
+    filter: blur(1.5px);
+    opacity: 0.78;
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .rd-app-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    background: linear-gradient(
+      155deg,
+      rgba(225, 239, 255, 0.56) 0%,
+      rgba(195, 222, 255, 0.62) 50%,
+      rgba(218, 233, 255, 0.66) 100%
+    );
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+  }
+
+  .rd-app-overlay-inner {
+    text-align: center;
+    max-width: 680px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .rd-app-overlay-icon {
+    width: 72px;
+    height: 72px;
+    border-radius: 20px;
+    object-fit: cover;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 16px 36px rgba(12, 42, 110, 0.24);
+  }
+
+  .rd-app-overlay-title {
+    font-family: var(--font-serif);
+    font-size: clamp(2.8rem, 6.5vw, 5.2rem);
+    font-weight: 700;
+    color: #0C2A6E;
+    line-height: 1.02;
+    letter-spacing: -0.025em;
+    margin: 0 0 2rem;
   }
 
   .rd-app-head {
