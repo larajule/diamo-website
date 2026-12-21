@@ -205,7 +205,7 @@ const translations = {
     // Datenschutz
     'datenschutz.title': 'Privacy Policy',
     'datenschutz.s1.h': '1. Controller',
-    'datenschutz.s1.p': 'The controller for data processing under the GDPR is:<br/><br/><strong>Lara Bullemer</strong><br/>diamo<br/>Deimern 5<br/>29614 Soltau<br/>Germany<br/>E-Mail: <a href="mailto:hello@diamo.club">hello@diamo.club</a>',
+    'datenschutz.s1.p': 'The controller for data processing under the GDPR is:<br/><br/><strong>Marie Johanna Westermann &amp; Lara Jule Ronia Bullemer</strong><br/>diamo<br/>Deimern 5<br/>29614 Soltau<br/>Germany<br/>E-Mail: <a href="mailto:hello@diamo.club">hello@diamo.club</a>',
     'datenschutz.s2.h': '2. Overview',
     'datenschutz.s2.p1': 'This privacy policy explains how diamo collects, processes and protects personal data — both on this website and in the diamo app (iOS / Android). Personal data is any information relating to an identified or identifiable natural person.',
     'datenschutz.s2.p2': 'We process your data exclusively on the basis of applicable law, in particular the General Data Protection Regulation (GDPR), the Federal Data Protection Act (BDSG) and the Telemedia Act (TMG).',
@@ -282,13 +282,13 @@ const translations = {
     'datenschutz.s11.h': '11. Changes to This Privacy Policy',
     'datenschutz.s11.p': 'We reserve the right to update this privacy policy. The current version is always available on this page. For material changes affecting your existing consent, we will inform you via the app or email and obtain new consent if required.',
     'datenschutz.s12.h': '12. Contact',
-    'datenschutz.s12.p': 'Questions about data protection:<br/>Email: <a href="mailto:hello@diamo.club">hello@diamo.club</a><br/>Post: Lara Bullemer, Deimern 5, 29614 Soltau, Germany',
+    'datenschutz.s12.p': 'Questions about data protection:<br/>Email: <a href="mailto:hello@diamo.club">hello@diamo.club</a><br/>Post: Marie Johanna Westermann &amp; Lara Jule Ronia Bullemer, Deimern 5, 29614 Soltau, Germany',
 
     // AGB
     'agb.title': 'Terms & Conditions',
     'agb.s1.h': '1. Provider & Scope',
     'agb.s1.p1': 'These Terms & Conditions apply to the use of the mobile application <strong>diamo</strong> (iOS and Android) and the associated website <strong>diamo.club</strong>.',
-    'agb.s1.p2': 'Provider:<br/><strong>Lara Bullemer</strong><br/>diamo<br/>Deimern 5<br/>29614 Soltau<br/>Germany<br/>Email: <a href="mailto:hello@diamo.club">hello@diamo.club</a>',
+    'agb.s1.p2': 'Providers:<br/><strong>Marie Johanna Westermann &amp; Lara Jule Ronia Bullemer</strong><br/>diamo<br/>Deimern 5<br/>29614 Soltau<br/>Germany<br/>Email: <a href="mailto:hello@diamo.club">hello@diamo.club</a>',
     'agb.s1.p3': 'By registering or using the diamo app, you agree to these Terms & Conditions.',
     'agb.s2.h': '2. Service Description',
     'agb.s2.p1': 'diamo is a cycle-based fitness tracking app that helps users adapt their training to the different phases of the menstrual cycle. The app offers:',
@@ -350,7 +350,7 @@ const translations = {
     'agb.s13.h': '13. Severability',
     'agb.s13.p': 'Should any provision of these Terms & Conditions be invalid, the validity of the remaining provisions shall be unaffected. The relevant statutory provision shall apply in place of the invalid provision.',
     'agb.s14.h': '14. Contact',
-    'agb.s14.p': 'Questions about these Terms:<br/>Email: <a href="mailto:hello@diamo.club">hello@diamo.club</a><br/>Post: Lara Bullemer, Deimern 5, 29614 Soltau, Germany',
+    'agb.s14.p': 'Questions about these Terms:<br/>Email: <a href="mailto:hello@diamo.club">hello@diamo.club</a><br/>Post: Marie Johanna Westermann &amp; Lara Jule Ronia Bullemer, Deimern 5, 29614 Soltau, Germany',
 
     // Disclaimer
     'disclaimer.title': 'Health Disclaimer',
@@ -378,7 +378,7 @@ const translations = {
     'disclaimer.s5.h': '5. Limitation of Liability',
     'disclaimer.s5.p1': 'By using diamo, you acknowledge and agree that:',
     'disclaimer.s5.li1': 'You exercise voluntarily and assume all risks associated with your chosen activities',
-    'disclaimer.s5.li2': 'diamo and its founder Lara Bullemer are not responsible for any injury, health deterioration, or adverse outcomes arising from the use of the app\'s recommendations',
+    'disclaimer.s5.li2': 'diamo and its founders Marie Johanna Westermann &amp; Lara Jule Ronia Bullemer are not responsible for any injury, health deterioration, or adverse outcomes arising from the use of the app\'s recommendations',
     'disclaimer.s5.li3': 'You will use your own judgment and seek professional guidance where appropriate before following any recommendations',
     'disclaimer.s5.li4': 'The information provided may not be applicable to your specific health situation',
     'disclaimer.s5.p2': 'This limitation does not apply in cases of intentional misconduct or gross negligence by diamo, nor for damages arising from injury to life, body or health.',
@@ -387,7 +387,7 @@ const translations = {
     'disclaimer.s7.h': '7. Third-Party Wearable Data',
     'disclaimer.s7.p': 'diamo can connect to Apple Health and Google Health Connect to import health metrics (e.g. heart rate, sleep, steps). diamo does not guarantee the accuracy of data from third-party devices. Any medical-grade interpretation of this data should be performed by a healthcare professional.',
     'disclaimer.s8.h': '8. Contact',
-    'disclaimer.s8.p': 'Questions about this disclaimer:<br/>Email: <a href="mailto:hello@diamo.club">hello@diamo.club</a><br/>Post: Lara Bullemer, diamo, Deimern 5, 29614 Soltau, Germany',
+    'disclaimer.s8.p': 'Questions about this disclaimer:<br/>Email: <a href="mailto:hello@diamo.club">hello@diamo.club</a><br/>Post: Marie Johanna Westermann &amp; Lara Jule Ronia Bullemer, diamo, Deimern 5, 29614 Soltau, Germany',
 
     'footer.blog': 'articles',
     'footer.blog.article1': 'muscle is more than a look.',
@@ -1114,7 +1114,7 @@ const translations = {
     // Datenschutz
     'datenschutz.title': 'Datenschutzerklärung',
     'datenschutz.s1.h': '1. Verantwortliche Stelle',
-    'datenschutz.s1.p': 'Verantwortlich für die Datenverarbeitung im Sinne der DSGVO ist:<br/><br/><strong>Lara Bullemer</strong><br/>diamo<br/>Deimern 5<br/>29614 Soltau<br/>Deutschland<br/>E-Mail: <a href="mailto:hello@diamo.club">hello@diamo.club</a>',
+    'datenschutz.s1.p': 'Verantwortlich für die Datenverarbeitung im Sinne der DSGVO ist:<br/><br/><strong>Marie Johanna Westermann &amp; Lara Jule Ronia Bullemer</strong><br/>diamo<br/>Deimern 5<br/>29614 Soltau<br/>Deutschland<br/>E-Mail: <a href="mailto:hello@diamo.club">hello@diamo.club</a>',
     'datenschutz.s2.h': '2. Überblick',
     'datenschutz.s2.p1': 'Diese Datenschutzerklärung informiert Sie darüber, wie diamo personenbezogene Daten erhebt, verarbeitet und schützt – sowohl auf dieser Website als auch in der diamo App (iOS / Android).',
     'datenschutz.s2.p2': 'Wir verarbeiten Ihre Daten ausschließlich auf Grundlage der geltenden gesetzlichen Bestimmungen, insbesondere der DSGVO, des BDSG und des TMG.',
@@ -1191,13 +1191,13 @@ const translations = {
     'datenschutz.s11.h': '11. Änderungen',
     'datenschutz.s11.p': 'Wir behalten uns vor, diese Erklärung anzupassen. Die aktuelle Version ist stets auf dieser Seite abrufbar.',
     'datenschutz.s12.h': '12. Kontakt',
-    'datenschutz.s12.p': 'Fragen zum Datenschutz:<br/>E-Mail: <a href="mailto:hello@diamo.club">hello@diamo.club</a><br/>Post: Lara Bullemer, Deimern 5, 29614 Soltau',
+    'datenschutz.s12.p': 'Fragen zum Datenschutz:<br/>E-Mail: <a href="mailto:hello@diamo.club">hello@diamo.club</a><br/>Post: Marie Johanna Westermann &amp; Lara Jule Ronia Bullemer, Deimern 5, 29614 Soltau',
 
     // AGB
     'agb.title': 'Allgemeine Geschäftsbedingungen (AGB)',
     'agb.s1.h': '1. Anbieter und Geltungsbereich',
     'agb.s1.p1': 'Diese AGB gelten für die Nutzung der mobilen Anwendung <strong>diamo</strong> (iOS und Android) sowie der zugehörigen Website <strong>diamo.club</strong>.',
-    'agb.s1.p2': 'Anbieterin ist:<br/><strong>Lara Bullemer</strong><br/>diamo<br/>Deimern 5<br/>29614 Soltau<br/>Deutschland<br/>E-Mail: <a href="mailto:hello@diamo.club">hello@diamo.club</a>',
+    'agb.s1.p2': 'Anbieterinnen sind:<br/><strong>Marie Johanna Westermann &amp; Lara Jule Ronia Bullemer</strong><br/>diamo<br/>Deimern 5<br/>29614 Soltau<br/>Deutschland<br/>E-Mail: <a href="mailto:hello@diamo.club">hello@diamo.club</a>',
     'agb.s1.p3': 'Mit der Registrierung oder Nutzung der diamo App erklären Sie sich mit diesen AGB einverstanden.',
     'agb.s2.h': '2. Leistungsbeschreibung',
     'agb.s2.p1': 'diamo ist eine App für zyklusbasiertes Fitness-Tracking. Die App bietet insbesondere:',
@@ -1259,7 +1259,7 @@ const translations = {
     'agb.s13.h': '13. Salvatorische Klausel',
     'agb.s13.p': 'Sollten einzelne Bestimmungen unwirksam sein, bleibt die Wirksamkeit der übrigen unberührt.',
     'agb.s14.h': '14. Kontakt',
-    'agb.s14.p': 'Fragen zu diesen AGB:<br/>E-Mail: <a href="mailto:hello@diamo.club">hello@diamo.club</a><br/>Post: Lara Bullemer, Deimern 5, 29614 Soltau',
+    'agb.s14.p': 'Fragen zu diesen AGB:<br/>E-Mail: <a href="mailto:hello@diamo.club">hello@diamo.club</a><br/>Post: Marie Johanna Westermann &amp; Lara Jule Ronia Bullemer, Deimern 5, 29614 Soltau',
 
     // Disclaimer
     'disclaimer.title': 'Gesundheitshinweis',
@@ -1287,7 +1287,7 @@ const translations = {
     'disclaimer.s5.h': '5. Haftungsbeschränkung',
     'disclaimer.s5.p1': 'Durch die Nutzung von diamo erkennen Sie an:',
     'disclaimer.s5.li1': 'Sie trainieren freiwillig und übernehmen alle damit verbundenen Risiken',
-    'disclaimer.s5.li2': 'diamo und Lara Bullemer sind nicht verantwortlich für Verletzungen oder gesundheitliche Schäden durch die Nutzung der App-Empfehlungen',
+    'disclaimer.s5.li2': 'diamo sowie Marie Johanna Westermann &amp; Lara Jule Ronia Bullemer sind nicht verantwortlich für Verletzungen oder gesundheitliche Schäden durch die Nutzung der App-Empfehlungen',
     'disclaimer.s5.li3': 'Sie nutzen Ihr eigenes Urteilsvermögen und holen ggf. professionellen Rat ein',
     'disclaimer.s5.li4': 'Die bereitgestellten Informationen sind möglicherweise nicht auf Ihre individuelle Gesundheitssituation anwendbar',
     'disclaimer.s5.p2': 'Diese Beschränkung gilt nicht bei Vorsatz oder grober Fahrlässigkeit sowie nicht für Schäden an Leben, Körper oder Gesundheit.',
@@ -1296,7 +1296,7 @@ const translations = {
     'disclaimer.s7.h': '7. Wearable-Daten Dritter',
     'disclaimer.s7.p': 'diamo kann sich mit Apple Health und Google Health Connect verbinden, um Gesundheitsdaten zu importieren. diamo garantiert nicht die Genauigkeit von Daten aus Drittgeräten. Medizinische Interpretationen dieser Daten sollten von Fachpersonal vorgenommen werden.',
     'disclaimer.s8.h': '8. Kontakt',
-    'disclaimer.s8.p': 'Fragen zu diesem Gesundheitshinweis:<br/>E-Mail: <a href="mailto:hello@diamo.club">hello@diamo.club</a><br/>Post: Lara Bullemer, diamo, Deimern 5, 29614 Soltau',
+    'disclaimer.s8.p': 'Fragen zu diesem Gesundheitshinweis:<br/>E-Mail: <a href="mailto:hello@diamo.club">hello@diamo.club</a><br/>Post: Marie Johanna Westermann &amp; Lara Jule Ronia Bullemer, diamo, Deimern 5, 29614 Soltau',
 
     'footer.blog': 'Blog',
     'footer.blog.article1': 'Fitness-Apps vs. Zyklus',
