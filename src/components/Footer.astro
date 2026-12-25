@@ -224,11 +224,14 @@
     color: rgba(255, 255, 255, 0.7);
   }
 
-  @media (max-width: 768px) {
+  @media (max-width: 1024px) {
     .footer-top {
       grid-template-columns: 1fr;
+      gap: var(--space-xl);
     }
+  }
 
+  @media (max-width: 600px) {
     .footer-links {
       grid-template-columns: 1fr;
       gap: var(--space-md);

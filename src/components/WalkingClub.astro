@@ -105,7 +105,7 @@ const clubPhotos = [
 <style>
   .club {
     background: linear-gradient(180deg, #EAF3FF 0%, #DDEBFF 52%, #EEF5FF 100%);
-    padding: 4.5rem 2rem 3.5rem;
+    padding: 4.5rem 0 3.5rem;
     position: relative;
     overflow: hidden;
   }
@@ -152,9 +152,9 @@ const clubPhotos = [
   }
 
   .club-strip-item {
-    width: 138px;
-    height: 174px;
-    border-radius: 12px;
+    width: 8.625rem;
+    height: 10.875rem;
+    border-radius: 0.75rem;
     overflow: hidden;
     flex-shrink: 0;
     box-shadow: 0 10px 24px rgba(12, 42, 110, 0.14);
@@ -198,8 +198,12 @@ const clubPhotos = [
     grid-template-columns: 1fr 1fr;
     gap: 5rem;
     align-items: center;
-    max-width: 1100px;
+    max-width: 68.75rem;
     margin: 0 auto;
+  }
+
+  .club-inner > * {
+    min-width: 0;
   }
 
   .club-label {
@@ -215,7 +219,7 @@ const clubPhotos = [
 
   .club-headline {
     font-family: var(--font-serif);
-    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-size: clamp(2rem, 6vw, 4.5rem);
     font-weight: 700;
     color: var(--navy, #002060);
     letter-spacing: -0.02em;
@@ -305,8 +309,8 @@ const clubPhotos = [
   /* ── Receipt Card ── */
   .receipt-card {
     perspective: 1000px;
-    width: 300px;
-    height: 520px;
+    width: min(18.75rem, 100%);
+    height: 32.5rem;
     margin: 0 auto;
     cursor: pointer;
   }
@@ -468,13 +472,13 @@ const clubPhotos = [
       gap: 3rem;
     }
     .receipt-card {
-      width: 260px;
+      width: min(280px, 100%);
       height: 480px;
     }
   }
 
-  @media (max-width: 768px) {
-    .club { padding: 5rem 1.5rem; }
+  @media (max-width: 600px) {
+    .club { padding: 3.75rem 0 3rem; }
   }
 </style>
 

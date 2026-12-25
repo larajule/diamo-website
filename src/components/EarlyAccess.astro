@@ -18,7 +18,7 @@
   .earlyaccess {
     position: relative;
     background: linear-gradient(150deg, #1644B8 0%, #2C7AFF 55%, #5E9EFF 100%);
-    padding: 4.25rem 2rem;
+    padding: 4.25rem 0;
     text-align: center;
     overflow: hidden;
   }
@@ -50,7 +50,7 @@
   .earlyaccess-content {
     position: relative;
     z-index: 2;
-    max-width: 640px;
+    max-width: 44rem;
     margin: 0 auto;
     display: flex;
     flex-direction: column;
@@ -64,7 +64,7 @@
 
   .earlyaccess-headline {
     font-family: var(--font-serif);
-    font-size: clamp(2.8rem, 7vw, 5.5rem);
+    font-size: clamp(2.1rem, 7vw, 5.5rem);
     font-weight: 700;
     color: #fff;
     line-height: 1.0;
@@ -95,6 +95,7 @@
     font-weight: 700;
     letter-spacing: 0.06em;
     padding: 1.1rem 3rem;
+    max-width: 100%;
     border-radius: 100px;
     border: none;
     background: #fff;
@@ -126,7 +127,8 @@
 
   .earlyaccess-privacy-link:hover { opacity: 0.75; }
 
-  @media (max-width: 768px) {
-    .earlyaccess { padding: 7rem 1.5rem; }
+  @media (max-width: 600px) {
+    .earlyaccess { padding: 4rem 0; }
+    .earlyaccess-btn { padding: 1rem 2.25rem; }
   }
 </style>

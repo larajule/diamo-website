@@ -212,9 +212,11 @@ const stripPhotos = [
   }
 
   .rd-wrap {
-    max-width: 1080px;
+    max-width: var(--max-width);
     margin: 0 auto;
-    padding: 0 2rem;
+    padding-inline: var(--container-pad);
+    width: 100%;
+    box-sizing: border-box;
   }
 
   .rd-eyebrow {
@@ -256,30 +258,30 @@ const stripPhotos = [
   }
 
   .rd-hero-glow--blue {
-    width: 520px;
-    height: 520px;
-    top: -120px;
-    right: -100px;
+    width: clamp(280px, 38vw, 720px);
+    height: clamp(280px, 38vw, 720px);
+    top: -12%;
+    right: -6%;
     background: rgba(44, 122, 255, 0.38);
   }
 
   .rd-hero-glow--lilac {
-    width: 420px;
-    height: 420px;
-    bottom: -140px;
-    left: -80px;
+    width: clamp(240px, 32vw, 600px);
+    height: clamp(240px, 32vw, 600px);
+    bottom: -16%;
+    left: -5%;
     background: rgba(155, 139, 203, 0.24);
   }
 
   .rd-hero-inner {
     position: relative;
     z-index: 1;
-    max-width: 840px;
+    max-width: calc(54rem + 2 * var(--container-pad));
   }
 
   .rd-hero-title {
     font-family: var(--font-serif);
-    font-size: clamp(3.4rem, 9vw, 6.5rem);
+    font-size: clamp(2.45rem, 9vw, 6.5rem);
     font-weight: 700;
     color: #fff;
     line-height: 0.96;
@@ -427,6 +429,10 @@ const stripPhotos = [
     grid-template-columns: 1.15fr 1fr;
     gap: 4rem;
     align-items: center;
+  }
+
+  .rd-letter-grid > * {
+    min-width: 0;
   }
 
   .rd-letter-photo {
@@ -579,16 +585,16 @@ const stripPhotos = [
 
   .rd-app-overlay-inner {
     text-align: center;
-    max-width: 680px;
+    max-width: 44rem;
     display: flex;
     flex-direction: column;
     align-items: center;
   }
 
   .rd-app-overlay-icon {
-    width: 72px;
-    height: 72px;
-    border-radius: 20px;
+    width: 4.5rem;
+    height: 4.5rem;
+    border-radius: 1.25rem;
     object-fit: cover;
     margin-bottom: 1.25rem;
     box-shadow: 0 16px 36px rgba(7, 25, 71, 0.34);
@@ -607,7 +613,7 @@ const stripPhotos = [
 
   .rd-app-overlay-title {
     font-family: var(--font-serif);
-    font-size: clamp(2.8rem, 6.5vw, 5.2rem);
+    font-size: clamp(2.1rem, 6.5vw, 5.2rem);
     font-weight: 700;
     color: #fff;
     line-height: 1.02;
@@ -678,11 +684,11 @@ const stripPhotos = [
   }
 
   .rd-stage-card {
-    max-width: 960px;
+    max-width: 60rem;
     margin: 0 auto;
     background: rgba(255, 255, 255, 0.78);
     border: 1px solid rgba(255, 255, 255, 0.96);
-    border-radius: 32px;
+    border-radius: 2rem;
     padding: 3rem 3.25rem;
     box-shadow: 0 28px 70px rgba(12, 42, 110, 0.08);
   }
@@ -692,6 +698,10 @@ const stripPhotos = [
     grid-template-columns: 1fr 1fr;
     gap: 3rem;
     align-items: center;
+  }
+
+  .rd-panel > * {
+    min-width: 0;
   }
 
   .rd-panel.active {
@@ -824,8 +834,8 @@ const stripPhotos = [
   .rd-phone {
     position: relative;
     z-index: 1;
-    width: 238px;
-    border-radius: 32px;
+    width: min(15rem, 100%);
+    border-radius: 2rem;
     overflow: hidden;
     border: 7px solid #101828;
     box-shadow: 0 24px 60px rgba(12, 42, 110, 0.18);
@@ -872,16 +882,47 @@ const stripPhotos = [
     margin-top: 3rem;
   }
 
-  @media (max-width: 860px) {
+  @media (max-width: 900px) {
     .rd-letter-grid,
     .rd-panel.active {
       grid-template-columns: 1fr;
       gap: 2.25rem;
     }
 
+    .rd-letter-photo {
+      max-width: 480px;
+      width: 100%;
+      margin-inline: auto;
+    }
+
     .rd-stage-card {
       padding: 2rem 1.4rem;
       border-radius: 24px;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .rd-hero {
+      padding: 4.25rem 0 3.75rem;
+    }
+
+    .rd-letter,
+    .rd-app-stage {
+      padding: 4rem 0;
+    }
+
+    .rd-mood-btns {
+      flex-wrap: wrap;
+    }
+
+    .rd-chip {
+      max-width: calc(100% - 1rem);
+      white-space: normal;
+      text-align: center;
+    }
+
+    .rd-app-overlay {
+      padding: 1.5rem;
     }
   }
 </style>

@@ -152,6 +152,7 @@
     border: 1px solid rgba(0,32,96,0.06);
     transition: transform 0.25s, box-shadow 0.25s;
     position: relative;
+    min-width: 0;
   }
 
   .kyb-card:hover {
@@ -281,18 +282,23 @@
     .kyb-featured-grid .kyb-card:first-child {
       grid-column: 1 / -1;
     }
+    .kyb-featured-grid .kyb-card:first-child .kyb-card-img {
+      aspect-ratio: 16 / 8;
+    }
   }
 
   @media (max-width: 768px) {
     .kyb { padding: 5rem 0; }
-    .kyb-header { padding: 0 1.5rem; flex-direction: column; align-items: flex-start; }
+    .kyb-header { flex-direction: column; align-items: flex-start; }
     .kyb-header-right { align-items: flex-start; }
     .kyb-sub { text-align: left; }
     .kyb-featured-grid {
       grid-template-columns: 1fr;
-      padding: 0 1.5rem;
       gap: 1rem;
     }
     .kyb-featured-grid .kyb-card:first-child { grid-column: auto; }
+    .kyb-featured-grid .kyb-card:first-child .kyb-card-img {
+      aspect-ratio: 16 / 10;
+    }
   }
 </style>

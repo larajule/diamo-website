@@ -63,7 +63,7 @@
     border: 1px solid rgba(21, 53, 168, 0.14);
     border-radius: 24px;
     padding: 2.75rem 2.25rem 2.15rem;
-    max-width: 420px;
+    max-width: 26.25rem;
     width: 100%;
     text-align: center;
     box-shadow: 0 24px 64px rgba(12, 42, 110, 0.24), 0 0 0 1px rgba(200, 222, 245, 0.6);
@@ -166,7 +166,7 @@
     cursor: pointer;
     transition: all 0.25s;
     width: 100%;
-    max-width: 280px;
+    max-width: 19rem;
   }
 
   .csb-btn-primary:hover {
@@ -182,7 +182,7 @@
     font-family: var(--font-sans, 'Inter', sans-serif);
     font-size: 0.86rem;
     font-weight: 600;
-    padding: 0.75rem 1.75rem;
+    padding: 0.75rem 1.4rem;
     border-radius: 100px;
     border: 1px solid rgba(12, 42, 110, 0.2);
     background: rgba(255, 255, 255, 0.6);
@@ -190,7 +190,8 @@
     text-decoration: none;
     transition: all 0.2s;
     width: 100%;
-    max-width: 280px;
+    max-width: 19rem;
+    white-space: nowrap;
   }
 
   .csb-btn-secondary:hover {
@@ -218,6 +219,11 @@
   @media (max-width: 480px) {
     .csb-card {
       padding: 2.5rem 1.5rem 2rem;
+    }
+
+    .csb-btn-secondary {
+      white-space: normal;
+      text-align: center;
     }
   }
 </style>

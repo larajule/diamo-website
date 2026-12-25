@@ -36,11 +36,12 @@
 <style>
   .navbar {
     position: sticky;
-    top: 36px;
+    top: 0;
     left: 0;
     right: 0;
+    width: 100%;
     z-index: 1000;
-    padding: 0 var(--space-md);
+    padding-inline: var(--container-pad);
     height: var(--nav-height);
     display: flex;
     align-items: center;
@@ -51,18 +52,24 @@
     transition: all var(--transition-base);
   }
 
+  :global(body:has(.ticker-wrap)) .navbar {
+    top: var(--ticker-height, 36px);
+  }
+
   .navbar.scrolled {
     border-bottom-color: var(--divider);
     box-shadow: var(--shadow-sm);
   }
 
   .nav-container {
-    max-width: var(--max-width);
+    max-width: calc(var(--max-width) - 2 * var(--container-pad));
     margin: 0 auto;
     width: 100%;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: var(--space-sm);
+    min-width: 0;
   }
 
   .nav-logo {
@@ -85,6 +92,7 @@
     color: var(--text-secondary);
     transition: color var(--transition-fast);
     position: relative;
+    white-space: nowrap;
   }
 
   .nav-link::after {
@@ -119,6 +127,7 @@
   .nav-cta {
     padding: 0.65rem 1.5rem;
     font-size: 0.85rem;
+    white-space: nowrap;
   }
 
   /* Language Toggle */
@@ -182,7 +191,7 @@
     transition: all var(--transition-fast);
   }
 
-  @media (max-width: 768px) {
+  @media (max-width: 1024px) {
     .nav-right-mobile {
       display: flex;
     }
@@ -203,13 +212,20 @@
       flex-direction: column;
       background: rgba(252, 251, 247, 0.98);
       backdrop-filter: blur(20px);
-      padding: var(--space-lg);
+      padding: var(--space-lg) var(--container-pad);
       gap: var(--space-md);
       border-bottom: 1px solid var(--divider);
+      box-shadow: var(--shadow-md);
     }
 
     .nav-links.open {
       display: flex;
+    }
+
+    .nav-cta {
+      width: 100%;
+      max-width: 280px;
+      justify-content: center;
     }
   }
 </style>
@@ -230,6 +246,13 @@
   const links = document.getElementById('nav-links');
   toggle?.addEventListener('click', () => {
     links?.classList.toggle('open');
+  });
+
+  // Close mobile menu when clicking a link or CTA
+  links?.querySelectorAll('a, button').forEach((item) => {
+    item.addEventListener('click', () => {
+      links?.classList.remove('open');
+    });
   });
 
   // Active nav link highlighting
